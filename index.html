@@ -1,0 +1,1332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">Free Online Calculators — Financial, Math, Health &amp; More</title>
+  <meta id="page-desc" name="description" content="Use 40+ free online calculators for finance, mortgage, BMI, calories, math, and more. Instant results, interactive SVG charts, exact formulas &amp; no signup." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" id="canonicalLink" href="https://www.calculator.net/" />
+
+  <!-- Open Graph / Social Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" id="ogTitle" content="Free Online Calculators — Financial, Math, Health &amp; More" />
+  <meta property="og:description" id="ogDesc" content="Use 40+ free online calculators for finance, mortgage, BMI, calories, math, and more. Instant results, interactive SVG charts, exact formulas &amp; no signup." />
+  <meta property="og:url" id="ogUrl" content="https://www.calculator.net/" />
+  <meta property="og:site_name" content="CalcSuite" />
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" id="twTitle" content="Free Online Calculators — Financial, Math, Health &amp; More" />
+  <meta name="twitter:description" id="twDesc" content="Use 40+ free online calculators for finance, mortgage, BMI, calories, math, and more. Instant results, interactive SVG charts, exact formulas &amp; no signup." />
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Unified Dynamic JSON-LD Structured Data -->
+  <script type="application/ld+json" id="dynamicSchema">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "CalcSuite",
+        "url": "https://www.calculator.net/",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://www.calculator.net/?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "Organization",
+        "name": "CalcSuite",
+        "url": "https://www.calculator.net/",
+        "description": "Free, private, offline-capable online calculators for finance, health, math, and science."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Are these online calculators free to use?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, all 40 calculators across Financial, Fitness & Health, Math, and Other categories are 100% free with no sign-up required." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I share my calculation results with others?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, click 'Share Link' inside any calculator to generate a URL that restores your exact inputs automatically." }
+          },
+          {
+            "@type": "Question",
+            "name": "Do the calculators work offline and save my history?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, charts use pure inline SVG and your recent calculations and pinned favorites are saved locally in your browser using localStorage." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --bg-mesh: radial-gradient(at 0% 0%, rgba(79, 70, 229, 0.08) 0px, transparent 50%),
+                 radial-gradient(at 100% 0%, rgba(16, 185, 129, 0.07) 0px, transparent 50%);
+      --card: #ffffff;
+      --card-glass: rgba(255, 255, 255, 0.85);
+      --card-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --accent: #4f46e5;
+      --accent-hover: #4338ca;
+      --accent-soft: rgba(79, 70, 229, 0.1);
+      --emerald: #10b981;
+      --emerald-soft: rgba(16, 185, 129, 0.1);
+      --emerald-border: rgba(16, 185, 129, 0.28);
+      --input-bg: #ffffff;
+      --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px -12px rgba(15, 23, 42, 0.08);
+      --shadow-hover: 0 12px 28px -10px rgba(79, 70, 229, 0.16);
+      --row-even: #f8fafc;
+    }
+
+    html.dark {
+      --bg: #0b1120;
+      --bg-mesh: radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.15) 0px, transparent 50%),
+                 radial-gradient(at 100% 0%, rgba(16, 185, 129, 0.1) 0px, transparent 50%);
+      --card: #111827;
+      --card-glass: rgba(17, 24, 39, 0.85);
+      --card-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #6366f1;
+      --accent-hover: #818cf8;
+      --accent-soft: rgba(99, 102, 241, 0.16);
+      --emerald: #10b981;
+      --emerald-soft: rgba(16, 185, 129, 0.14);
+      --emerald-border: rgba(16, 185, 129, 0.35);
+      --input-bg: #0f172a;
+      --shadow-card: 0 4px 20px -4px rgba(0, 0, 0, 0.45);
+      --shadow-hover: 0 12px 30px -8px rgba(99, 102, 241, 0.28);
+      --row-even: #162032;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      background-image: var(--bg-mesh);
+      background-attachment: fixed;
+      color: var(--text);
+      margin: 0;
+      padding: 0;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    h1, h2, h3, .font-display { font-family: 'Plus Jakarta Sans', 'Inter', sans-serif; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+
+    .glass-nav {
+      background: var(--card-glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .bento-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+      transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .bento-card-hover:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .cat-pill {
+      padding: 6px 14px;
+      border-radius: 9999px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+    .cat-pill:hover { color: var(--text); background: var(--card-subtle); }
+    .cat-pill.active {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 2px 10px rgba(79, 70, 229, 0.35);
+    }
+
+    .sci-display {
+      background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+      color: #ffffff;
+      border-radius: 14px;
+      padding: 14px 18px;
+      margin-bottom: 12px;
+      border: 1px solid rgba(99, 102, 241, 0.3);
+      min-height: 82px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: right;
+      overflow-x: auto;
+      box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.35);
+    }
+    .sci-history { font-size: 13px; color: #a5b4fc; min-height: 18px; white-space: nowrap; }
+    .sci-output { font-size: 30px; font-weight: 700; letter-spacing: -0.5px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+    .sci-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+    @media (min-width: 640px) { .sci-grid { grid-template-columns: repeat(10, 1fr); } }
+
+    .sci-btn {
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 10px 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      user-select: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      transition: transform 0.08s ease, background-color 0.15s ease, border-color 0.15s ease;
+    }
+    .sci-btn:active { transform: scale(0.94); }
+    .sci-btn-fn { background: var(--card-subtle); color: var(--text-muted); }
+    .sci-btn-fn:hover { color: var(--text); border-color: var(--border-strong); }
+    .sci-btn-num { background: var(--card); color: var(--text); font-size: 15px; font-weight: 700; box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
+    .sci-btn-num:hover { background: var(--card-subtle); border-color: var(--border-strong); }
+    .sci-btn-op { background: var(--accent-soft); color: var(--accent); border-color: rgba(79, 70, 229, 0.25); font-size: 16px; font-weight: 700; }
+    .sci-btn-op:hover { background: var(--accent); color: #ffffff; }
+    .sci-btn-eq { background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%); color: #ffffff; border: none; font-size: 18px; font-weight: 700; box-shadow: 0 4px 12px rgba(79, 70, 229, 0.35); }
+    .sci-btn-eq:hover { filter: brightness(1.08); }
+    .sci-btn-ac { background: rgba(239, 68, 68, 0.1); color: #ef4444; border-color: rgba(239, 68, 68, 0.25); }
+    .sci-btn-ac:hover { background: #ef4444; color: #ffffff; }
+
+    .cn-input {
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 8px 12px;
+      background: var(--input-bg);
+      color: var(--text);
+      font-size: 14px;
+      font-weight: 500;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .cn-input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+
+    .cn-btn-calc {
+      background: var(--accent);
+      color: #ffffff;
+      border: none;
+      font-weight: 600;
+      padding: 9px 18px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 14px;
+      box-shadow: 0 2px 10px rgba(79, 70, 229, 0.25);
+      transition: all 0.15s ease;
+    }
+    .cn-btn-calc:hover { background: var(--accent-hover); transform: translateY(-1px); }
+
+    .cn-btn-sec {
+      background: var(--card-subtle);
+      color: var(--text);
+      border: 1px solid var(--border);
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 12.5px;
+      transition: all 0.15s ease;
+    }
+    .cn-btn-sec:hover { border-color: var(--border-strong); }
+
+    .cn-btn-clear {
+      background: transparent;
+      color: var(--text-muted);
+      border: 1px solid var(--border-strong);
+      font-weight: 600;
+      padding: 9px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .cn-btn-clear:hover { color: var(--text); background: var(--card-subtle); }
+
+    .cn-result-card {
+      background: var(--card);
+      border: 1px solid var(--emerald-border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+    .cn-result-header {
+      background: var(--emerald-soft);
+      border-bottom: 1px solid var(--emerald-border);
+      color: #059669;
+      padding: 14px 18px;
+      font-size: 18px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    html.dark .cn-result-header { color: #34d399; }
+    .cn-result-body { padding: 18px; }
+
+    .cn-table { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+    .cn-table th, .cn-table td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); }
+    .cn-table th { position: sticky; top: 0; background: var(--card-subtle); color: var(--text); font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; z-index: 2; }
+    .cn-table tr:nth-child(even) td { background: var(--row-even); }
+
+    .cn-dir-list li { display: flex; align-items: center; justify-content: space-between; padding: 6px 8px; margin: 0 -8px; border-radius: 8px; font-size: 13.5px; transition: background-color 0.15s ease; }
+    .cn-dir-list li:hover { background: var(--card-subtle); }
+    .cn-dir-list a { color: var(--text); font-weight: 500; text-decoration: none; flex: 1; }
+    .cn-dir-list a:hover { color: var(--accent); }
+
+    .cn-tip {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 16px; height: 16px; border-radius: 9999px;
+      background: var(--card-subtle); border: 1px solid var(--border-strong);
+      color: var(--text-muted); font-size: 10px; font-weight: 700;
+      cursor: help; position: relative; margin-left: 4px;
+    }
+    .cn-tip:hover::after {
+      content: attr(data-tip); position: absolute; bottom: 135%; left: 50%; transform: translateX(-50%);
+      background: #0f172a; color: #f8fafc; padding: 8px 10px; border-radius: 8px;
+      font-size: 11px; font-weight: 500; width: 220px; z-index: 50;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3); line-height: 1.4; pointer-events: none;
+    }
+
+    details.faq-item { border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; background: var(--card); }
+    details.faq-item summary { cursor: pointer; font-weight: 600; font-size: 14px; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item[open] summary span.chev { transform: rotate(180deg); }
+
+    @media print {
+      header, footer, #history-drawer, #directory-section, .no-print { display: none !important; }
+      body { background: #fff !important; color: #000 !important; }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-6 right-6 bg-[#0f172a] text-white px-4 py-2.5 rounded-xl shadow-2xl text-sm font-semibold z-50 hidden flex items-center gap-2 border border-slate-700">
+    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+    <span id="toast-msg">Copied!</span>
+  </div>
+
+  <!-- Sticky Frosted-Glass Top Navbar -->
+  <header class="glass-nav sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <a href="#home" onclick="navigateTo('home'); return false;" class="flex items-center gap-2.5 no-underline">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center text-white font-display font-extrabold text-sm shadow-md">∑</div>
+        <div class="leading-tight">
+          <div class="font-display font-extrabold text-lg tracking-tight text-[var(--text)]">Calc<span class="text-[var(--accent)]">Suite</span></div>
+          <div class="text-[10px] font-medium text-[var(--text-muted)] -mt-0.5 hidden sm:block">40 Free Online Calculators</div>
+        </div>
+      </a>
+
+      <div class="relative flex-1 max-w-md order-3 md:order-2 w-full md:w-auto">
+        <div class="relative">
+          <svg class="w-4 h-4 text-[var(--text-muted)] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 1 1 5 11a6 6 0 0 1 12 0z"/></svg>
+          <input type="text" id="calc-search" placeholder="Search 40 calculators (mortgage, bmi, age)..." class="cn-input w-full pl-9 pr-14 py-2 text-sm rounded-xl bg-[var(--card-subtle)] border-[var(--border)]" oninput="filterCalculators(this.value)" />
+          <kbd class="hidden sm:inline-flex items-center px-1.5 py-0.5 text-[10px] font-semibold text-[var(--text-muted)] bg-[var(--card)] border border-[var(--border-strong)] rounded-md absolute right-2.5 top-1/2 -translate-y-1/2">⌘K</kbd>
+        </div>
+        <div id="search-results" class="hidden absolute left-0 right-0 mt-2 bg-[var(--card)] border border-[var(--border)] rounded-xl shadow-2xl p-2 max-h-72 overflow-y-auto z-50"></div>
+      </div>
+
+      <div class="flex items-center gap-2 order-2 md:order-3">
+        <button type="button" onclick="toggleHistoryDrawer()" class="cn-btn-sec flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-[var(--accent)]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>
+          <span class="hidden sm:inline">History</span>
+          <span id="hist-count" class="px-1.5 py-0.5 rounded-full text-[10px] font-bold bg-[var(--accent-soft)] text-[var(--accent)]">0</span>
+        </button>
+        <button type="button" id="dark-toggle" onclick="toggleDarkMode()" class="cn-btn-sec flex items-center gap-1" title="Toggle Dark Mode">
+          <span id="dark-icon">🌙</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-4 pb-2.5 flex items-center gap-1.5 overflow-x-auto no-print">
+      <button type="button" class="cat-pill active" data-cat-tab="all" onclick="filterDirectoryCategory('all')">All Tools</button>
+      <button type="button" class="cat-pill" data-cat-tab="cat-financial" onclick="filterDirectoryCategory('cat-financial')">Financial</button>
+      <button type="button" class="cat-pill" data-cat-tab="cat-fitness" onclick="filterDirectoryCategory('cat-fitness')">Fitness &amp; Health</button>
+      <button type="button" class="cat-pill" data-cat-tab="cat-math" onclick="filterDirectoryCategory('cat-math')">Math</button>
+      <button type="button" class="cat-pill" data-cat-tab="cat-other" onclick="filterDirectoryCategory('cat-other')">Other</button>
+    </div>
+  </header>
+
+  <!-- Slide-over Recent History Drawer -->
+  <div id="history-drawer" class="hidden fixed inset-y-0 right-0 w-80 max-w-full bg-[var(--card)] border-l border-[var(--border)] shadow-2xl z-40 flex flex-col">
+    <div class="px-5 py-4 border-b border-[var(--border)] flex items-center justify-between">
+      <div>
+        <h2 class="font-display font-bold text-base">Recent History</h2>
+        <p class="text-[11px] text-[var(--text-muted)]">Saved locally in your browser</p>
+      </div>
+      <div class="flex items-center gap-3">
+        <button type="button" onclick="clearHistory()" class="text-xs font-semibold text-rose-500 hover:underline">Clear</button>
+        <button type="button" onclick="toggleHistoryDrawer()" class="w-7 h-7 rounded-lg bg-[var(--card-subtle)] flex items-center justify-center font-bold">&times;</button>
+      </div>
+    </div>
+    <div id="history-list" class="flex-1 overflow-y-auto p-4 space-y-2.5 text-xs"></div>
+  </div>
+
+  <!-- Main Content Container -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-6">
+    <!-- HOME VIEW -->
+    <div id="home-view">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+        <section class="lg:col-span-8 bento-card flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div>
+                <h1 class="text-lg font-bold tracking-tight">Scientific Calculator</h1>
+                <p class="text-xs text-[var(--text-muted)]">Keyboard ready • Trig, logs, powers, factorials &amp; memory</p>
+              </div>
+              <div class="flex items-center gap-2">
+                <div class="inline-flex p-0.5 rounded-lg bg-[var(--card-subtle)] border border-[var(--border)] text-xs font-semibold">
+                  <button type="button" id="angle-deg-btn" onclick="sciSetAngle('deg')" class="px-2.5 py-1 rounded-md bg-[var(--card)] text-[var(--accent)] shadow-sm">Deg</button>
+                  <button type="button" id="angle-rad-btn" onclick="sciSetAngle('rad')" class="px-2.5 py-1 rounded-md text-[var(--text-muted)]">Rad</button>
+                </div>
+                <div id="sci-mem-indicator" class="px-2.5 py-1 rounded-lg bg-[var(--accent-soft)] text-[var(--accent)] text-xs font-bold tabular-nums">M: 0</div>
+              </div>
+            </div>
+
+            <div class="sci-display">
+              <div class="sci-history" id="sci-history">&nbsp;</div>
+              <div class="sci-output" id="sci-output">0</div>
+            </div>
+
+            <div class="sci-grid">
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciFunc('sin')">sin</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciFunc('cos')">cos</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciFunc('tan')">tan</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciToggleAngle()">Deg/Rad</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciInput('(')">(</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciInput(')')">)</button>
+              <button type="button" class="sci-btn sci-btn-ac" onclick="sciAllClear()">AC</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciBackspace()">⌫</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciMemory('M+')">M+</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciMemory('M-')">M-</button>
+
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciFunc('asin')">sin<sup>-1</sup></button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciFunc('acos')">cos<sup>-1</sup></button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciFunc('atan')">tan<sup>-1</sup></button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciConst('pi')">π</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciConst('e')">e</button>
+              <button type="button" class="sci-btn sci-btn-num" onclick="sciInput('7')">7</button>
+              <button type="button" class="sci-btn sci-btn-num" onclick="sciInput('8')">8</button>
+              <button type="button" class="sci-btn sci-btn-num" onclick="sciInput('9')">9</button>
+              <button type="button" class="sci-btn sci-btn-op" onclick="sciInput('/')">÷</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciMemory('MR')">MR</button>
+
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciInput('^')">x<sup>y</sup></button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciPower(3)">x<sup>3</sup></button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciPower(2)">x<sup>2</sup></button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciFunc('exp')">e<sup>x</sup></button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciFunc('pow10')">10<sup>x</sup></button>
+              <button type="button" class="sci-btn sci-btn-num" onclick="sciInput('4')">4</button>
+              <button type="button" class="sci-btn sci-btn-num" onclick="sciInput('5')">5</button>
+              <button type="button" class="sci-btn sci-btn-num" onclick="sciInput('6')">6</button>
+              <button type="button" class="sci-btn sci-btn-op" onclick="sciInput('*')">×</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciFunc('rnd')">RND</button>
+
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciInput('yroot')"><sup>y</sup>√x</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciFunc('cbrt')"><sup>3</sup>√x</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciFunc('sqrt')">√x</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciFunc('ln')">ln</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciFunc('log')">log</button>
+              <button type="button" class="sci-btn sci-btn-num" onclick="sciInput('1')">1</button>
+              <button type="button" class="sci-btn sci-btn-num" onclick="sciInput('2')">2</button>
+              <button type="button" class="sci-btn sci-btn-num" onclick="sciInput('3')">3</button>
+              <button type="button" class="sci-btn sci-btn-op" onclick="sciInput('-')">−</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciAns()">Ans</button>
+
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciFunc('inv')">1/x</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciFunc('fact')">n!</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciNegate()">±</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciInput('E')">EXP</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciInput('%')">%</button>
+              <button type="button" class="sci-btn sci-btn-num" onclick="sciInput('0')">0</button>
+              <button type="button" class="sci-btn sci-btn-num" onclick="sciInput('.')">.</button>
+              <button type="button" class="sci-btn sci-btn-eq" onclick="sciEquals()">=</button>
+              <button type="button" class="sci-btn sci-btn-op" onclick="sciInput('+')">+</button>
+              <button type="button" class="sci-btn sci-btn-fn" onclick="sciMemory('MC')">MC</button>
+            </div>
+          </div>
+        </section>
+
+        <aside class="lg:col-span-4 flex flex-col gap-5">
+          <div id="favorites-bar" class="bento-card hidden">
+            <div class="flex items-center justify-between mb-2.5">
+              <h2 class="text-xs font-bold uppercase tracking-wider text-[var(--text-muted)]">Pinned Favorites</h2>
+              <span class="text-amber-500 text-sm">★</span>
+            </div>
+            <div id="favorites-list" class="flex flex-wrap gap-2"></div>
+          </div>
+
+          <div class="bento-card flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <h2 class="text-sm font-bold">Popular Calculators</h2>
+                <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-[var(--emerald-soft)] text-emerald-600 dark:text-emerald-400">Most Used</span>
+              </div>
+              <div class="grid grid-cols-2 gap-2.5 text-xs">
+                <a href="?calc=mortgage" onclick="openCalc('mortgage'); return false;" class="p-2.5 rounded-xl bg-[var(--card-subtle)] border border-[var(--border)] hover:border-[var(--accent)] font-semibold transition flex items-center gap-2 no-underline text-[var(--text)]"><span>🏠</span> Mortgage</a>
+                <a href="?calc=bmi" onclick="openCalc('bmi'); return false;" class="p-2.5 rounded-xl bg-[var(--card-subtle)] border border-[var(--border)] hover:border-[var(--accent)] font-semibold transition flex items-center gap-2 no-underline text-[var(--text)]"><span>⚖️</span> BMI Calc</a>
+                <a href="?calc=loan" onclick="openCalc('loan'); return false;" class="p-2.5 rounded-xl bg-[var(--card-subtle)] border border-[var(--border)] hover:border-[var(--accent)] font-semibold transition flex items-center gap-2 no-underline text-[var(--text)]"><span>💳</span> Loan Calc</a>
+                <a href="?calc=calorie" onclick="openCalc('calorie'); return false;" class="p-2.5 rounded-xl bg-[var(--card-subtle)] border border-[var(--border)] hover:border-[var(--accent)] font-semibold transition flex items-center gap-2 no-underline text-[var(--text)]"><span>🔥</span> Calorie / TDEE</a>
+                <a href="?calc=compound-interest" onclick="openCalc('compound-interest'); return false;" class="p-2.5 rounded-xl bg-[var(--card-subtle)] border border-[var(--border)] hover:border-[var(--accent)] font-semibold transition flex items-center gap-2 no-underline text-[var(--text)]"><span>📈</span> Compound</a>
+                <a href="?calc=percentage" onclick="openCalc('percentage'); return false;" class="p-2.5 rounded-xl bg-[var(--card-subtle)] border border-[var(--border)] hover:border-[var(--accent)] font-semibold transition flex items-center gap-2 no-underline text-[var(--text)]"><span>％</span> Percentage</a>
+                <a href="?calc=age" onclick="openCalc('age'); return false;" class="p-2.5 rounded-xl bg-[var(--card-subtle)] border border-[var(--border)] hover:border-[var(--accent)] font-semibold transition flex items-center gap-2 no-underline text-[var(--text)]"><span>🎂</span> Age Calc</a>
+                <a href="?calc=password" onclick="openCalc('password'); return false;" class="p-2.5 rounded-xl bg-[var(--card-subtle)] border border-[var(--border)] hover:border-[var(--accent)] font-semibold transition flex items-center gap-2 no-underline text-[var(--text)]"><span>🔐</span> Password</a>
+              </div>
+            </div>
+
+            <div class="mt-4 pt-4 border-t border-[var(--border)]">
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-[var(--text-muted)]">Recent Activity</span>
+                <button type="button" onclick="toggleHistoryDrawer()" class="text-xs font-semibold text-[var(--accent)] hover:underline">View all →</button>
+              </div>
+              <div id="recent-preview" class="text-xs text-[var(--text-muted)]">Run any calculator to save your history here.</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- DEDICATED CALCULATOR WORKSPACE VIEW -->
+    <section id="calc-view" class="hidden">
+      <div class="text-xs font-medium text-[var(--text-muted)] mb-3 no-print flex items-center gap-1.5">
+        <a href="#home" onclick="navigateTo('home'); return false;" class="hover:text-[var(--accent)]">Home</a>
+        <span>/</span>
+        <span id="calc-breadcrumb-cat">Category</span>
+        <span>/</span>
+        <strong id="calc-breadcrumb-name" class="text-[var(--text)]">Calculator</strong>
+      </div>
+
+      <div class="bento-card mb-5 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <div class="flex items-center gap-2.5">
+            <h1 id="calc-title" class="text-2xl font-extrabold tracking-tight">Calculator</h1>
+            <button type="button" id="fav-btn" onclick="toggleFavorite(activeCalcId)" class="no-print text-lg w-8 h-8 rounded-lg border border-[var(--border)] bg-[var(--card-subtle)] flex items-center justify-center hover:border-amber-400 transition" title="Pin to Favorites">☆</button>
+          </div>
+          <p id="calc-desc" class="text-sm text-[var(--text-muted)] mt-1"></p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 no-print">
+          <button type="button" onclick="copyShareLink()" class="cn-btn-sec">🔗 Share Link</button>
+          <button type="button" onclick="copyActiveResult()" class="cn-btn-sec">📋 Copy Result</button>
+          <button type="button" onclick="navigateTo('home')" class="cn-btn-sec">← All Tools</button>
+        </div>
+      </div>
+
+      <div id="calc-body" class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start"></div>
+      <div id="calc-schedule-wrap" class="hidden mt-6 bento-card"></div>
+      <div id="calc-seo-block" class="mt-6 space-y-5 text-sm no-print"></div>
+      <div id="calc-related-wrap" class="mt-6 bento-card no-print"></div>
+    </section>
+
+    <!-- 4-CATEGORY BENTO DIRECTORY -->
+    <section id="directory-section" class="mt-8">
+      <div class="flex items-center justify-between mb-4">
+        <h2 class="text-lg font-bold tracking-tight">Browse All Calculators</h2>
+        <span class="text-xs font-medium text-[var(--text-muted)]">40 Free Tools • Instant Results</span>
+      </div>
+
+      <div id="directory-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div id="cat-financial" class="bento-card bento-card-hover dir-cat-card">
+          <div class="flex items-center justify-between mb-3 pb-2.5 border-b border-[var(--border)]">
+            <h3 class="font-bold text-base flex items-center gap-2"><span>💰</span> Financial</h3>
+            <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-[var(--accent-soft)] text-[var(--accent)]">15</span>
+          </div>
+          <ul class="cn-dir-list list-none p-0 m-0">
+            <li><a href="?calc=mortgage" onclick="openCalc('mortgage'); return false;">Mortgage Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('mortgage')" data-star="mortgage">☆</button></li>
+            <li><a href="?calc=loan" onclick="openCalc('loan'); return false;">Loan Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('loan')" data-star="loan">☆</button></li>
+            <li><a href="?calc=auto-loan" onclick="openCalc('auto-loan'); return false;">Auto Loan Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('auto-loan')" data-star="auto-loan">☆</button></li>
+            <li><a href="?calc=interest" onclick="openCalc('interest'); return false;">Interest Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('interest')" data-star="interest">☆</button></li>
+            <li><a href="?calc=payment" onclick="openCalc('payment'); return false;">Payment Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('payment')" data-star="payment">☆</button></li>
+            <li><a href="?calc=retirement" onclick="openCalc('retirement'); return false;">Retirement Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('retirement')" data-star="retirement">☆</button></li>
+            <li><a href="?calc=amortization" onclick="openCalc('amortization'); return false;">Amortization Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('amortization')" data-star="amortization">☆</button></li>
+            <li><a href="?calc=investment" onclick="openCalc('investment'); return false;">Investment Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('investment')" data-star="investment">☆</button></li>
+            <li><a href="?calc=inflation" onclick="openCalc('inflation'); return false;">Inflation Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('inflation')" data-star="inflation">☆</button></li>
+            <li><a href="?calc=finance" onclick="openCalc('finance'); return false;">Finance Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('finance')" data-star="finance">☆</button></li>
+            <li><a href="?calc=income-tax" onclick="openCalc('income-tax'); return false;">Income Tax Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('income-tax')" data-star="income-tax">☆</button></li>
+            <li><a href="?calc=compound-interest" onclick="openCalc('compound-interest'); return false;">Compound Interest</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('compound-interest')" data-star="compound-interest">☆</button></li>
+            <li><a href="?calc=salary" onclick="openCalc('salary'); return false;">Salary Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('salary')" data-star="salary">☆</button></li>
+            <li><a href="?calc=interest-rate" onclick="openCalc('interest-rate'); return false;">Interest Rate Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('interest-rate')" data-star="interest-rate">☆</button></li>
+            <li><a href="?calc=sales-tax" onclick="openCalc('sales-tax'); return false;">Sales Tax Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('sales-tax')" data-star="sales-tax">☆</button></li>
+          </ul>
+        </div>
+
+        <div id="cat-fitness" class="bento-card bento-card-hover dir-cat-card">
+          <div class="flex items-center justify-between mb-3 pb-2.5 border-b border-[var(--border)]">
+            <h3 class="font-bold text-base flex items-center gap-2"><span>❤️</span> Fitness &amp; Health</h3>
+            <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-[var(--emerald-soft)] text-emerald-600 dark:text-emerald-400">9</span>
+          </div>
+          <ul class="cn-dir-list list-none p-0 m-0">
+            <li><a href="?calc=bmi" onclick="openCalc('bmi'); return false;">BMI Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('bmi')" data-star="bmi">☆</button></li>
+            <li><a href="?calc=calorie" onclick="openCalc('calorie'); return false;">Calorie Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('calorie')" data-star="calorie">☆</button></li>
+            <li><a href="?calc=body-fat" onclick="openCalc('body-fat'); return false;">Body Fat Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('body-fat')" data-star="body-fat">☆</button></li>
+            <li><a href="?calc=bmr" onclick="openCalc('bmr'); return false;">BMR Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('bmr')" data-star="bmr">☆</button></li>
+            <li><a href="?calc=ideal-weight" onclick="openCalc('ideal-weight'); return false;">Ideal Weight Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('ideal-weight')" data-star="ideal-weight">☆</button></li>
+            <li><a href="?calc=pace" onclick="openCalc('pace'); return false;">Pace Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('pace')" data-star="pace">☆</button></li>
+            <li><a href="?calc=pregnancy" onclick="openCalc('pregnancy'); return false;">Pregnancy Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('pregnancy')" data-star="pregnancy">☆</button></li>
+            <li><a href="?calc=pregnancy-conception" onclick="openCalc('pregnancy-conception'); return false;">Conception Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('pregnancy-conception')" data-star="pregnancy-conception">☆</button></li>
+            <li><a href="?calc=due-date" onclick="openCalc('due-date'); return false;">Due Date Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('due-date')" data-star="due-date">☆</button></li>
+          </ul>
+        </div>
+
+        <div id="cat-math" class="bento-card bento-card-hover dir-cat-card">
+          <div class="flex items-center justify-between mb-3 pb-2.5 border-b border-[var(--border)]">
+            <h3 class="font-bold text-base flex items-center gap-2"><span>∑</span> Math</h3>
+            <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-400">6</span>
+          </div>
+          <ul class="cn-dir-list list-none p-0 m-0">
+            <li><a href="#home" onclick="navigateTo('home'); return false;">Scientific Calculator</a></li>
+            <li><a href="?calc=fraction" onclick="openCalc('fraction'); return false;">Fraction Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('fraction')" data-star="fraction">☆</button></li>
+            <li><a href="?calc=percentage" onclick="openCalc('percentage'); return false;">Percentage Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('percentage')" data-star="percentage">☆</button></li>
+            <li><a href="?calc=random" onclick="openCalc('random'); return false;">Random Number Gen</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('random')" data-star="random">☆</button></li>
+            <li><a href="?calc=triangle" onclick="openCalc('triangle'); return false;">Triangle Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('triangle')" data-star="triangle">☆</button></li>
+            <li><a href="?calc=std-dev" onclick="openCalc('std-dev'); return false;">Standard Deviation</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('std-dev')" data-star="std-dev">☆</button></li>
+          </ul>
+        </div>
+
+        <div id="cat-other" class="bento-card bento-card-hover dir-cat-card">
+          <div class="flex items-center justify-between mb-3 pb-2.5 border-b border-[var(--border)]">
+            <h3 class="font-bold text-base flex items-center gap-2"><span>🧰</span> Other Tools</h3>
+            <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-rose-500/15 text-rose-600 dark:text-rose-400">10</span>
+          </div>
+          <ul class="cn-dir-list list-none p-0 m-0">
+            <li><a href="?calc=age" onclick="openCalc('age'); return false;">Age Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('age')" data-star="age">☆</button></li>
+            <li><a href="?calc=date" onclick="openCalc('date'); return false;">Date Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('date')" data-star="date">☆</button></li>
+            <li><a href="?calc=time" onclick="openCalc('time'); return false;">Time Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('time')" data-star="time">☆</button></li>
+            <li><a href="?calc=hours" onclick="openCalc('hours'); return false;">Hours Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('hours')" data-star="hours">☆</button></li>
+            <li><a href="?calc=gpa" onclick="openCalc('gpa'); return false;">GPA Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('gpa')" data-star="gpa">☆</button></li>
+            <li><a href="?calc=grade" onclick="openCalc('grade'); return false;">Grade Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('grade')" data-star="grade">☆</button></li>
+            <li><a href="?calc=concrete" onclick="openCalc('concrete'); return false;">Concrete Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('concrete')" data-star="concrete">☆</button></li>
+            <li><a href="?calc=subnet" onclick="openCalc('subnet'); return false;">Subnet Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('subnet')" data-star="subnet">☆</button></li>
+            <li><a href="?calc=password" onclick="openCalc('password'); return false;">Password Generator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('password')" data-star="password">☆</button></li>
+            <li><a href="?calc=conversion" onclick="openCalc('conversion'); return false;">Conversion Calculator</a><button class="text-xs opacity-50 hover:opacity-100" onclick="toggleFavorite('conversion')" data-star="conversion">☆</button></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-[var(--border)] mt-10 py-6 text-xs text-[var(--text-muted)]">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-4 font-medium">
+        <a href="#home" onclick="navigateTo('home'); return false;" class="hover:text-[var(--accent)]">Home</a>
+        <a href="#cat-financial" onclick="filterDirectoryCategory('cat-financial'); return false;" class="hover:text-[var(--accent)]">Financial</a>
+        <a href="#cat-fitness" onclick="filterDirectoryCategory('cat-fitness'); return false;" class="hover:text-[var(--accent)]">Health</a>
+        <a href="#cat-math" onclick="filterDirectoryCategory('cat-math'); return false;" class="hover:text-[var(--accent)]">Math</a>
+        <button type="button" onclick="openSeoModal()" class="text-[var(--accent)] hover:underline font-semibold">Sitemap &amp; Robots.txt</button>
+      </div>
+      <div>&copy; 2026 CalcSuite. Free, private, offline-capable online calculators.</div>
+    </div>
+  </footer>
+
+  <!-- Built-in SEO Files Generator Modal -->
+  <div id="seo-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm">
+    <div class="bento-card w-full max-w-2xl max-h-[88vh] flex flex-col p-0 overflow-hidden shadow-2xl">
+      <div class="px-5 py-4 border-b border-[var(--border)] flex items-center justify-between">
+        <div>
+          <h2 class="font-display font-bold text-base">SEO Files Generator</h2>
+          <p class="text-[11px] text-[var(--text-muted)]">Generate ready-to-upload sitemap.xml &amp; robots.txt for all 40 tools</p>
+        </div>
+        <button type="button" onclick="closeSeoModal()" class="w-8 h-8 rounded-lg bg-[var(--card-subtle)] flex items-center justify-center font-bold text-lg hover:bg-[var(--border)]">&times;</button>
+      </div>
+      <div class="p-5 overflow-y-auto space-y-4 text-sm flex-1">
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-[var(--text-muted)] mb-1.5">Live Domain URL</label>
+          <div class="flex gap-2">
+            <input id="seo-domain-input" type="url" class="cn-input flex-1 text-xs" placeholder="https://yourdomain.me" oninput="refreshSeoFiles()" />
+            <button type="button" onclick="refreshSeoFiles()" class="cn-btn-sec text-xs">Regenerate</button>
+          </div>
+        </div>
+        <div class="inline-flex p-1 rounded-xl bg-[var(--card-subtle)] border border-[var(--border)] gap-1">
+          <button type="button" id="seo-tab-sitemap" onclick="switchSeoTab('sitemap')" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-[var(--accent)] text-white">sitemap.xml</button>
+          <button type="button" id="seo-tab-robots" onclick="switchSeoTab('robots')" class="px-3 py-1.5 rounded-lg text-xs font-bold text-[var(--text-muted)]">robots.txt</button>
+          <button type="button" id="seo-tab-check" onclick="switchSeoTab('check')" class="px-3 py-1.5 rounded-lg text-xs font-bold text-[var(--text-muted)]">4-Step Checklist</button>
+        </div>
+        <div id="seo-panel-sitemap" class="space-y-2">
+          <div class="flex justify-end gap-2">
+            <button type="button" onclick="copyText(document.getElementById('seo-sitemap-out').value, 'sitemap.xml copied!')" class="cn-btn-sec text-xs">📋 Copy XML</button>
+            <button type="button" onclick="downloadSeoFile('sitemap.xml', document.getElementById('seo-sitemap-out').value, 'application/xml')" class="cn-btn-calc text-xs py-1.5 px-3">⬇ Download sitemap.xml</button>
+          </div>
+          <textarea id="seo-sitemap-out" readonly rows="10" class="cn-input w-full font-mono text-[11px] leading-relaxed"></textarea>
+        </div>
+        <div id="seo-panel-robots" class="hidden space-y-2">
+          <div class="flex justify-end gap-2">
+            <button type="button" onclick="copyText(document.getElementById('seo-robots-out').value, 'robots.txt copied!')" class="cn-btn-sec text-xs">📋 Copy TXT</button>
+            <button type="button" onclick="downloadSeoFile('robots.txt', document.getElementById('seo-robots-out').value, 'text/plain')" class="cn-btn-calc text-xs py-1.5 px-3">⬇ Download robots.txt</button>
+          </div>
+          <textarea id="seo-robots-out" readonly rows="6" class="cn-input w-full font-mono text-xs leading-relaxed"></textarea>
+        </div>
+        <div id="seo-panel-check" class="hidden space-y-2.5 text-xs">
+          <div class="p-3 rounded-xl bg-[var(--card-subtle)] border border-[var(--border)]"><strong class="text-[var(--text)]">1. Upload to Root Domain</strong><p class="text-[var(--text-muted)] mt-0.5">Place both <code>sitemap.xml</code> and <code>robots.txt</code> in your repo root so they load at <code>/sitemap.xml</code> and <code>/robots.txt</code>.</p></div>
+          <div class="p-3 rounded-xl bg-[var(--card-subtle)] border border-[var(--border)]"><strong class="text-[var(--text)]">2. Verify in Google Search Console</strong><p class="text-[var(--text-muted)] mt-0.5">Add your domain property, go to <strong>Sitemaps</strong>, enter <code>sitemap.xml</code>, and click <strong>Submit</strong>.</p></div>
+          <div class="p-3 rounded-xl bg-[var(--card-subtle)] border border-[var(--border)]"><strong class="text-[var(--text)]">3. Submit to Bing Webmaster Tools</strong><p class="text-[var(--text-muted)] mt-0.5">Import your site directly from Google Search Console inside Bing Webmaster Tools.</p></div>
+          <div class="p-3 rounded-xl bg-[var(--card-subtle)] border border-[var(--border)]"><strong class="text-[var(--text)]">4. Monitor Rich Results</strong><p class="text-[var(--text-muted)] mt-0.5">Check <strong>Enhancements / FAQ</strong> and <strong>Core Web Vitals</strong> after indexing.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let activeCalcId = null, lastResultText = '', lastScheduleRows = [], lastScheduleHeaders = [], currentScheduleMode = 'yearly', currentUnitMode = 'metric';
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      document.getElementById('toast-msg').textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.add('hidden'), 2200);
+    }
+    function copyText(text, label = 'Copied!') {
+      const ta = document.createElement('textarea');
+      ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
+      showToast(label);
+    }
+    function applyDarkMode(isDark) {
+      document.documentElement.classList.toggle('dark', isDark);
+      document.getElementById('dark-icon').textContent = isDark ? '☀️' : '🌙';
+    }
+    function toggleDarkMode() {
+      const next = !document.documentElement.classList.contains('dark');
+      localStorage.setItem('cn_dark', next ? '1' : '0');
+      applyDarkMode(next);
+    }
+    applyDarkMode(localStorage.getItem('cn_dark') === '1');
+
+    function filterDirectoryCategory(catId) {
+      document.querySelectorAll('.cat-pill').forEach(p => p.classList.toggle('active', p.getAttribute('data-cat-tab') === catId));
+      document.querySelectorAll('.dir-cat-card').forEach(card => card.classList.toggle('hidden', catId !== 'all' && card.id !== catId));
+      const dir = document.getElementById('directory-section');
+      if (catId !== 'all' && dir) dir.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function getFavorites() { try { return JSON.parse(localStorage.getItem('cn_favs') || '[]'); } catch { return []; } }
+    function toggleFavorite(id) {
+      if (!id) return;
+      let favs = getFavorites();
+      if (favs.includes(id)) favs = favs.filter(x => x !== id); else favs.push(id);
+      localStorage.setItem('cn_favs', JSON.stringify(favs));
+      renderFavorites();
+      showToast(favs.includes(id) ? 'Pinned to Favorites!' : 'Removed from Favorites');
+    }
+    function renderFavorites() {
+      const favs = getFavorites(), bar = document.getElementById('favorites-bar'), list = document.getElementById('favorites-list');
+      bar.classList.toggle('hidden', favs.length === 0);
+      list.innerHTML = favs.map(id => {
+        const item = CATALOG.find(c => c.id === id);
+        return item ? `<a href="?calc=${id}" onclick="openCalc('${id}'); return false;" class="px-2.5 py-1 bg-[var(--card-subtle)] border border-[var(--border)] hover:border-amber-400 rounded-lg font-semibold text-xs text-[var(--text)] no-underline">★ ${item.name.replace(' Calculator','')}</a>` : '';
+      }).join('');
+      document.querySelectorAll('[data-star]').forEach(btn => {
+        const id = btn.getAttribute('data-star');
+        btn.textContent = favs.includes(id) ? '★' : '☆';
+        btn.style.color = favs.includes(id) ? '#f59e0b' : '';
+      });
+      const activeBtn = document.getElementById('fav-btn');
+      if (activeBtn && activeCalcId) {
+        activeBtn.textContent = favs.includes(activeCalcId) ? '★' : '☆';
+        activeBtn.style.color = favs.includes(activeCalcId) ? '#f59e0b' : '';
+      }
+    }
+
+    function getHistory() { try { return JSON.parse(localStorage.getItem('cn_hist') || '[]'); } catch { return []; } }
+    function saveHistory(calcId, summary, inputsObj) {
+      const item = CATALOG.find(c => c.id === calcId);
+      if (!item) return;
+      let hist = getHistory();
+      hist.unshift({ id: calcId, name: item.name, summary, inputs: inputsObj || {}, ts: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) });
+      localStorage.setItem('cn_hist', JSON.stringify(hist.slice(0, 20)));
+      renderHistory();
+    }
+    function clearHistory() { localStorage.removeItem('cn_hist'); renderHistory(); showToast('History cleared'); }
+    function toggleHistoryDrawer() { document.getElementById('history-drawer').classList.toggle('hidden'); renderHistory(); }
+    function restoreHistory(idx) {
+      const h = getHistory()[idx];
+      if (!h) return;
+      document.getElementById('history-drawer').classList.add('hidden');
+      openCalc(h.id, h.inputs);
+    }
+    function renderHistory() {
+      const hist = getHistory();
+      document.getElementById('hist-count').textContent = hist.length;
+      const list = document.getElementById('history-list'), preview = document.getElementById('recent-preview');
+      if (!hist.length) {
+        list.innerHTML = '<div class="text-[var(--text-muted)] text-center py-8">No recent calculations yet.</div>';
+        if (preview) preview.innerHTML = 'Run any calculator to save your history here.';
+        return;
+      }
+      if (preview) {
+        preview.innerHTML = hist.slice(0, 2).map((h, i) => `
+          <div class="flex items-center justify-between py-1.5 border-b border-[var(--border)] last:border-b-0">
+            <div class="truncate pr-2"><strong class="text-[var(--text)]">${h.name.replace(' Calculator','')}</strong>: <span class="text-emerald-600 dark:text-emerald-400 font-medium">${h.summary}</span></div>
+            <button type="button" onclick="restoreHistory(${i})" class="text-[var(--accent)] font-semibold shrink-0 hover:underline">Open</button>
+          </div>`).join('');
+      }
+      list.innerHTML = hist.map((h, i) => `
+        <div class="p-3 border border-[var(--border)] rounded-xl bg-[var(--card-subtle)]">
+          <div class="flex justify-between items-center mb-1"><strong class="text-[var(--text)]">${h.name}</strong><span class="text-[10px] text-[var(--text-muted)]">${h.ts}</span></div>
+          <div class="text-emerald-600 dark:text-emerald-400 font-semibold mb-1.5 tabular-nums">${h.summary}</div>
+          <button type="button" onclick="restoreHistory(${i})" class="text-[11px] font-semibold text-[var(--accent)] hover:underline">Restore Inputs →</button>
+        </div>`).join('');
+    }
+
+    function getActiveInputs() {
+      const obj = {};
+      document.querySelectorAll('#calc-body input[id], #calc-body select[id], #calc-body textarea[id]').forEach(el => {
+        obj[el.id] = el.type === 'checkbox' ? (el.checked ? '1' : '0') : el.value;
+      });
+      return obj;
+    }
+    function copyShareLink() {
+      if (!activeCalcId) return;
+      const params = new URLSearchParams();
+      params.set('calc', activeCalcId);
+      Object.entries(getActiveInputs()).forEach(([k, v]) => params.set(k, v));
+      copyText(`${window.location.origin}${window.location.pathname}?${params.toString()}`, 'Shareable link copied!');
+    }
+    function copyActiveResult() { if (lastResultText) copyText(lastResultText, 'Result copied!'); }
+
+    function buildDonutSVG(segments, centerLabel, centerVal) {
+      const total = segments.reduce((s, x) => s + Math.max(0, x.value), 0) || 1;
+      const r = 60, c = 2 * Math.PI * r;
+      let offset = 0;
+      const circles = segments.map(seg => {
+        const dash = (Math.max(0, seg.value) / total) * c;
+        const svg = `<circle cx="80" cy="80" r="${r}" fill="transparent" stroke="${seg.color}" stroke-width="22" stroke-dasharray="${dash.toFixed(2)} ${c.toFixed(2)}" stroke-dashoffset="${(-offset).toFixed(2)}" transform="rotate(-90 80 80)" />`;
+        offset += dash;
+        return svg;
+      }).join('');
+      const legend = segments.map(seg => {
+        const pct = ((Math.max(0, seg.value) / total) * 100).toFixed(1);
+        return `<div class="flex items-center justify-between text-xs gap-3 tabular-nums"><span class="flex items-center gap-2"><span class="inline-block w-3 h-3 rounded-full" style="background:${seg.color}"></span><span class="text-[var(--text-muted)]">${seg.label}</span></span><strong class="text-[var(--text)]">${pct}%</strong></div>`;
+      }).join('');
+      return `<div class="flex flex-col sm:flex-row items-center gap-5 mt-4 pt-4 border-t border-[var(--border)]"><svg viewBox="0 0 160 160" width="144" height="144" class="shrink-0">${circles}<text x="80" y="74" text-anchor="middle" font-size="11" fill="var(--text-muted)">${centerLabel}</text><text x="80" y="93" text-anchor="middle" font-size="14" font-weight="700" fill="var(--text)">${centerVal}</text></svg><div class="w-full space-y-2">${legend}</div></div>`;
+    }
+
+    function exportScheduleCSV() {
+      if (!lastScheduleRows.length) return;
+      const csv = [lastScheduleHeaders.join(','), ...lastScheduleRows.map(r => r.join(','))].join('\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a'); a.href = url; a.download = `${activeCalcId || 'schedule'}.csv`; a.click(); URL.revokeObjectURL(url);
+      showToast('CSV exported!');
+    }
+
+    let sciExpr = '', sciLastAns = 0, sciMem = 0, sciAngleMode = 'deg', sciJustEvaluated = false;
+    const sciOutEl = document.getElementById('sci-output'), sciHistEl = document.getElementById('sci-history'), sciMemEl = document.getElementById('sci-mem-indicator');
+    function sciUpdateDisplay(val) { sciOutEl.textContent = val !== undefined ? val : (sciExpr || '0'); }
+    function sciSetAngle(mode) {
+      sciAngleMode = mode;
+      const degBtn = document.getElementById('angle-deg-btn'), radBtn = document.getElementById('angle-rad-btn');
+      if (degBtn && radBtn) {
+        degBtn.className = mode === 'deg' ? 'px-2.5 py-1 rounded-md bg-[var(--card)] text-[var(--accent)] shadow-sm' : 'px-2.5 py-1 rounded-md text-[var(--text-muted)]';
+        radBtn.className = mode === 'rad' ? 'px-2.5 py-1 rounded-md bg-[var(--card)] text-[var(--accent)] shadow-sm' : 'px-2.5 py-1 rounded-md text-[var(--text-muted)]';
+      }
+    }
+    function sciToggleAngle() { sciSetAngle(sciAngleMode === 'deg' ? 'rad' : 'deg'); }
+    function sciInput(ch) { if (sciJustEvaluated && /[0-9.]/.test(ch)) sciExpr = ''; sciJustEvaluated = false; sciExpr += (ch === 'yroot') ? '**(1/' : ch; sciUpdateDisplay(); }
+    function sciConst(c) { if (sciJustEvaluated) sciExpr = ''; sciJustEvaluated = false; sciExpr += String(c === 'pi' ? Math.PI : Math.E); sciUpdateDisplay(); }
+    function sciAllClear() { sciExpr = ''; sciHistEl.innerHTML = '&nbsp;'; sciJustEvaluated = false; sciUpdateDisplay('0'); }
+    function sciBackspace() { sciExpr = sciExpr.slice(0, -1); sciUpdateDisplay(); }
+    function sciAns() { if (sciJustEvaluated) sciExpr = ''; sciJustEvaluated = false; sciExpr += String(sciLastAns); sciUpdateDisplay(); }
+    function sciEvalRaw(expr) {
+      if (!expr) return 0;
+      const sanitized = expr.replace(/×/g,'*').replace(/÷/g,'/').replace(/−/g,'-').replace(/\^/g,'**').replace(/%/g,'/100');
+      if (!/^[0-9+\-*/().eE\s]+$/.test(sanitized)) throw new Error('Invalid');
+      return Function('"use strict"; return (' + sanitized + ')')();
+    }
+    function sciFormat(num) { return (!isFinite(num) || isNaN(num)) ? 'Error' : parseFloat(num.toPrecision(12)).toString(); }
+    function sciEquals() {
+      try {
+        const open = (sciExpr.match(/\(/g) || []).length, close = (sciExpr.match(/\)/g) || []).length;
+        const run = sciExpr + ')'.repeat(Math.max(0, open - close));
+        const res = sciEvalRaw(run);
+        sciHistEl.textContent = run + ' ='; sciLastAns = res; sciExpr = sciFormat(res); sciJustEvaluated = true; sciUpdateDisplay(sciExpr);
+      } catch { sciUpdateDisplay('Error'); sciJustEvaluated = true; }
+    }
+    function sciCurrentValue() { try { return sciExpr ? sciEvalRaw(sciExpr) : sciLastAns; } catch { return NaN; } }
+    function sciPower(p) { const v = sciCurrentValue(); if (isNaN(v)) return sciUpdateDisplay('Error'); const res = Math.pow(v, p); sciHistEl.textContent = `(${v})^${p} =`; sciLastAns = res; sciExpr = sciFormat(res); sciJustEvaluated = true; sciUpdateDisplay(sciExpr); }
+    function sciFactorial(n) { if (n < 0 || !Number.isInteger(n) || n > 170) return NaN; let r = 1; for (let i = 2; i <= n; i++) r *= i; return r; }
+    function sciFunc(fn) {
+      const v = sciCurrentValue(); if (isNaN(v) && fn !== 'rnd') return sciUpdateDisplay('Error');
+      const toRad = sciAngleMode === 'deg' ? Math.PI / 180 : 1, fromRad = sciAngleMode === 'deg' ? 180 / Math.PI : 1;
+      const map = { sin:()=>Math.sin(v*toRad), cos:()=>Math.cos(v*toRad), tan:()=>Math.tan(v*toRad), asin:()=>Math.asin(v)*fromRad, acos:()=>Math.acos(v)*fromRad, atan:()=>Math.atan(v)*fromRad, sqrt:()=>Math.sqrt(v), cbrt:()=>Math.cbrt(v), ln:()=>Math.log(v), log:()=>Math.log10(v), exp:()=>Math.exp(v), pow10:()=>Math.pow(10,v), inv:()=>1/v, fact:()=>sciFactorial(v), rnd:()=>Math.random() };
+      const res = map[fn](); sciHistEl.textContent = `${fn}(${fn === 'rnd' ? '' : v}) =`; sciLastAns = res; sciExpr = sciFormat(res); sciJustEvaluated = true; sciUpdateDisplay(sciExpr);
+    }
+    function sciNegate() { const v = sciCurrentValue(); if (!isNaN(v)) { sciExpr = sciFormat(-v); sciUpdateDisplay(sciExpr); } }
+    function sciMemory(op) {
+      const v = sciCurrentValue();
+      if (op === 'M+' && !isNaN(v)) sciMem += v;
+      if (op === 'M-' && !isNaN(v)) sciMem -= v;
+      if (op === 'MC') sciMem = 0;
+      if (op === 'MR') { sciExpr = sciFormat(sciMem); sciJustEvaluated = true; sciUpdateDisplay(sciExpr); }
+      sciMemEl.textContent = `M: ${sciFormat(sciMem)}`;
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); const s = document.getElementById('calc-search'); s.focus(); s.select(); return; }
+      const homeVisible = !document.getElementById('home-view').classList.contains('hidden');
+      const tag = document.activeElement.tagName.toLowerCase();
+      if (!homeVisible || tag === 'input' || tag === 'textarea') return;
+      if (/^[0-9+\-*/().%]$/.test(e.key)) sciInput(e.key);
+      else if (e.key === 'Enter' || e.key === '=') { e.preventDefault(); sciEquals(); }
+      else if (e.key === 'Backspace') sciBackspace();
+      else if (e.key === 'Escape') sciAllClear();
+    });
+
+    const CATALOG = [
+      { id: 'mortgage', name: 'Mortgage Calculator', cat: 'Financial Calculators', desc: 'Estimate your monthly mortgage payment including principal, interest, taxes, and insurance with an interactive donut chart and full amortization schedule.' },
+      { id: 'loan', name: 'Loan Calculator', cat: 'Financial Calculators', desc: 'Calculate monthly payments, total interest, and view a full printable amortization schedule.' },
+      { id: 'auto-loan', name: 'Auto Loan Calculator', cat: 'Financial Calculators', desc: 'Calculate monthly car loan payments with interest rate and term.' },
+      { id: 'interest', name: 'Interest Calculator', cat: 'Financial Calculators', desc: 'Calculate compound interest growth over time with visual breakdown.' },
+      { id: 'payment', name: 'Payment Calculator', cat: 'Financial Calculators', desc: 'Determine monthly payment needed to pay off any fixed loan.' },
+      { id: 'retirement', name: 'Retirement Calculator', cat: 'Financial Calculators', desc: 'Project your retirement savings with recurring monthly contributions.' },
+      { id: 'amortization', name: 'Amortization Calculator', cat: 'Financial Calculators', desc: 'View monthly and yearly principal vs. interest payoff schedules.' },
+      { id: 'investment', name: 'Investment Calculator', cat: 'Financial Calculators', desc: 'Estimate future investment value with compound returns.' },
+      { id: 'inflation', name: 'Inflation Calculator', cat: 'Financial Calculators', desc: 'Model long-term compounding value changes over time.' },
+      { id: 'finance', name: 'Finance Calculator', cat: 'Financial Calculators', desc: 'Evaluate loans, interest rates, and total payoff costs.' },
+      { id: 'income-tax', name: 'Income Tax Calculator', cat: 'Financial Calculators', desc: 'Estimate annual income tax and net take-home pay.' },
+      { id: 'compound-interest', name: 'Compound Interest Calculator', cat: 'Financial Calculators', desc: 'Calculate compound growth with a visual breakdown chart and year-by-year table.' },
+      { id: 'salary', name: 'Salary Calculator', cat: 'Financial Calculators', desc: 'Convert annual pay after tax into monthly take-home income.' },
+      { id: 'interest-rate', name: 'Interest Rate Calculator', cat: 'Financial Calculators', desc: 'Compute total interest cost on a fixed loan.' },
+      { id: 'sales-tax', name: 'Sales Tax Calculator', cat: 'Financial Calculators', desc: 'Calculate total price including sales tax.' },
+      { id: 'bmi', name: 'BMI Calculator', cat: 'Fitness & Health Calculators', desc: 'Calculate your Body Mass Index (BMI) with seamless Metric ↔ Imperial conversion.' },
+      { id: 'calorie', name: 'Calorie Calculator', cat: 'Fitness & Health Calculators', desc: 'Estimate daily calorie needs (TDEE) with Metric ↔ Imperial conversion.' },
+      { id: 'body-fat', name: 'Body Fat Calculator', cat: 'Fitness & Health Calculators', desc: 'Estimate body fat percentage using the US Navy method.' },
+      { id: 'bmr', name: 'BMR Calculator', cat: 'Fitness & Health Calculators', desc: 'Calculate your Basal Metabolic Rate (calories burned at rest).' },
+      { id: 'ideal-weight', name: 'Ideal Weight Calculator', cat: 'Fitness & Health Calculators', desc: 'Estimate healthy body weight range based on height and gender.' },
+      { id: 'pace', name: 'Pace Calculator', cat: 'Fitness & Health Calculators', desc: 'Calculate running or walking pace per km and speed.' },
+      { id: 'pregnancy', name: 'Pregnancy Calculator', cat: 'Fitness & Health Calculators', desc: 'Estimate due date from your last menstrual period.' },
+      { id: 'pregnancy-conception', name: 'Pregnancy Conception Calculator', cat: 'Fitness & Health Calculators', desc: 'Estimate probable conception window based on your last period.' },
+      { id: 'due-date', name: 'Due Date Calculator', cat: 'Fitness & Health Calculators', desc: 'Estimate your baby’s due date using Naegele’s rule.' },
+      { id: 'fraction', name: 'Fraction Calculator', cat: 'Math Calculators', desc: 'Add, subtract, multiply, and divide fractions with simplified results.' },
+      { id: 'percentage', name: 'Percentage Calculator', cat: 'Math Calculators', desc: 'Solve common percentage calculations quickly.' },
+      { id: 'random', name: 'Random Number Generator', cat: 'Math Calculators', desc: 'Generate random integers within any custom minimum and maximum range.' },
+      { id: 'triangle', name: 'Triangle Calculator', cat: 'Math Calculators', desc: 'Calculate area and perimeter of a triangle from its three sides.' },
+      { id: 'std-dev', name: 'Standard Deviation Calculator', cat: 'Math Calculators', desc: 'Compute mean, variance, and standard deviation for a dataset.' },
+      { id: 'age', name: 'Age Calculator', cat: 'Other Calculators', desc: 'Calculate exact age in years, months, days, and total days lived.' },
+      { id: 'date', name: 'Date Calculator', cat: 'Other Calculators', desc: 'Calculate exact days, weeks, and months between two dates.' },
+      { id: 'time', name: 'Time Calculator', cat: 'Other Calculators', desc: 'Calculate elapsed hours and minutes between two times.' },
+      { id: 'hours', name: 'Hours Calculator', cat: 'Other Calculators', desc: 'Calculate total hours worked between start and end times.' },
+      { id: 'gpa', name: 'GPA Calculator', cat: 'Other Calculators', desc: 'Calculate your semester Grade Point Average (4.0 scale).' },
+      { id: 'grade', name: 'Grade Calculator', cat: 'Other Calculators', desc: 'Compute your weighted final course grade.' },
+      { id: 'concrete', name: 'Concrete Calculator', cat: 'Other Calculators', desc: 'Estimate concrete volume in cubic yards and bags needed.' },
+      { id: 'subnet', name: 'Subnet Calculator', cat: 'Other Calculators', desc: 'Calculate IPv4 CIDR usable hosts.' },
+      { id: 'password', name: 'Password Generator', cat: 'Other Calculators', desc: 'Generate strong, secure random passwords.' },
+      { id: 'conversion', name: 'Conversion Calculator', cat: 'Other Calculators', desc: 'Convert between Length, Weight, and Temperature units.' }
+    ];
+
+    function getSEOContent(id) {
+      const defaults = {
+        mortgage: { formula: 'M = P × [ r(1 + r)^n ] / [ (1 + r)^n − 1 ] + Monthly Taxes + Insurance', example: 'For a $320,000 loan at 6.5% APR over 30 years (360 months), Principal & Interest equals $2,022.62/month plus taxes and insurance.', faqs: [['What does amortization mean?','Amortization is the process of paying off a loan over time with fixed monthly payments.'],['What is APR vs Interest Rate?','APR includes the interest rate plus lender fees and closing costs.'],['Can I export the amortization schedule?','Yes! Click Export CSV or Print directly above the amortization table.']] },
+        bmi: { formula: 'Metric: BMI = weight (kg) / [height (m)]²  |  Imperial: BMI = 703 × weight (lbs) / [height (in)]²', example: 'A person weighing 70 kg at 175 cm (1.75 m) has a BMI of 22.9 kg/m² (Normal weight).', faqs: [['What is a healthy BMI range?','For most adults, a healthy BMI falls between 18.5 and 24.9 kg/m².'],['Does switching Metric/Imperial clear my values?','No—our unit toggle automatically converts your typed values.'],['Is BMI accurate for athletes?','BMI does not distinguish between muscle and fat mass.']] },
+        calorie: { formula: 'Mifflin-St Jeor BMR: (10×kg) + (6.25×cm) − (5×age) + s (s = +5 male, −161 female). TDEE = BMR × Activity Factor.', example: 'A 25-year-old male weighing 70 kg at 175 cm has a BMR of ~1,674 kcal/day.', faqs: [['What is the difference between BMR and TDEE?','BMR is calories burned at rest; TDEE adds daily activity.'],['How big a deficit is safe for weight loss?','A deficit of 250 to 500 kcal/day typically yields 0.25–0.5 kg/week.'],['Should I recalculate as I lose weight?','Yes, daily calorie needs shift with body weight.']] }
+      };
+      const entry = defaults[id] || {
+        formula: 'Uses standard industry mathematical formula with real-time input validation.',
+        example: 'Enter your values above and press Calculate. Use Share Link to bookmark your exact scenario.',
+        faqs: [['How accurate is this calculator?','All formulas use double-precision JavaScript arithmetic.'],['Are my inputs sent to any server?','No. All calculations run 100% locally in your browser.'],['How do I save a calculation?','Every calculation is logged to your local History drawer.']]
+      };
+      return `<div class="grid grid-cols-1 md:grid-cols-2 gap-4"><div class="bento-card"><h3 class="font-bold text-sm uppercase tracking-wider text-[var(--text-muted)] mb-2">Exact Formula</h3><p class="font-mono text-xs bg-[var(--card-subtle)] p-3 rounded-xl border border-[var(--border)] leading-relaxed">${entry.formula}</p></div><div class="bento-card"><h3 class="font-bold text-sm uppercase tracking-wider text-[var(--text-muted)] mb-2">Worked Example</h3><p class="text-xs leading-relaxed text-[var(--text-muted)]">${entry.example}</p></div></div><div class="bento-card"><h3 class="font-bold text-base mb-3">Frequently Asked Questions</h3><div class="space-y-2">${entry.faqs.map(([q,a],idx)=>`<details class="faq-item" ${idx===0?'open':''}><summary>${q}<span class="chev text-[var(--text-muted)] transition-transform duration-200">▾</span></summary><p class="text-xs text-[var(--text-muted)] mt-2 leading-relaxed">${a}</p></details>`).join('')}</div></div>`;
+    }
+
+    function filterCalculators(query) {
+      const box = document.getElementById('search-results'), q = (query || '').trim().toLowerCase();
+      if (!q) { box.classList.add('hidden'); box.innerHTML = ''; return; }
+      const matches = CATALOG.filter(c => c.name.toLowerCase().includes(q) || c.cat.toLowerCase().includes(q));
+      box.innerHTML = matches.length ? matches.map(c => `<a href="?calc=${c.id}" onclick="openCalc('${c.id}'); document.getElementById('search-results').classList.add('hidden'); return false;" class="flex items-center justify-between px-3 py-2 rounded-lg hover:bg-[var(--card-subtle)] no-underline"><span class="font-semibold text-sm text-[var(--text)]">${c.name}</span><span class="text-[11px] text-[var(--text-muted)]">${c.cat.replace(' Calculators','')}</span></a>`).join('') : '<div class="text-sm text-[var(--text-muted)] p-3 text-center">No calculators found.</div>';
+      box.classList.remove('hidden');
+    }
+    document.addEventListener('click', (e) => {
+      const sr = document.getElementById('search-results'), si = document.getElementById('calc-search');
+      if (!sr.contains(e.target) && e.target !== si) sr.classList.add('hidden');
+    });
+
+    function navigateTo(view) {
+      activeCalcId = null;
+      document.getElementById('home-view').classList.toggle('hidden', view !== 'home');
+      document.getElementById('calc-view').classList.toggle('hidden', view === 'home');
+      if (view === 'home') {
+        const homeTitle = 'Free Online Calculators — Financial, Math, Health & More';
+        const homeDesc = 'Use 40+ free online calculators for finance, mortgage, BMI, calories, math, and more. Instant results, interactive SVG charts, exact formulas & no signup.';
+        const baseOrigin = window.location.origin && window.location.origin !== 'null' ? window.location.origin : 'https://www.calculator.net';
+        const homeUrl = `${baseOrigin}${window.location.pathname}`;
+        document.getElementById('page-title').textContent = homeTitle;
+        document.getElementById('page-desc').setAttribute('content', homeDesc);
+        document.getElementById('canonicalLink').setAttribute('href', homeUrl);
+        document.getElementById('ogTitle').setAttribute('content', homeTitle);
+        document.getElementById('ogDesc').setAttribute('content', homeDesc);
+        document.getElementById('ogUrl').setAttribute('content', homeUrl);
+        document.getElementById('twTitle').setAttribute('content', homeTitle);
+        document.getElementById('twDesc').setAttribute('content', homeDesc);
+        history.replaceState(null, '', window.location.pathname);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function updateCalcSEO(item) {
+      const baseOrigin = window.location.origin && window.location.origin !== 'null' ? window.location.origin : 'https://www.calculator.net';
+      const calcUrl = `${baseOrigin}${window.location.pathname}?calc=${item.id}`;
+      const title = `${item.name} — Free Online Tool & Formula | CalcSuite`;
+      const rawDesc = `Free ${item.name}: ${item.desc} Get instant accurate results, exact formulas, worked examples, and zero sign-up.`;
+      const metaDesc = rawDesc.length > 158 ? rawDesc.slice(0, 155).trim() + '...' : rawDesc;
+      document.getElementById('page-title').textContent = title;
+      document.getElementById('page-desc').setAttribute('content', metaDesc);
+      document.getElementById('canonicalLink').setAttribute('href', calcUrl);
+      document.getElementById('ogTitle').setAttribute('content', title);
+      document.getElementById('ogDesc').setAttribute('content', metaDesc);
+      document.getElementById('ogUrl').setAttribute('content', calcUrl);
+      document.getElementById('twTitle').setAttribute('content', title);
+      document.getElementById('twDesc').setAttribute('content', metaDesc);
+
+      const relatedWrap = document.getElementById('calc-related-wrap');
+      if (relatedWrap) {
+        const related = CATALOG.filter(c => c.cat === item.cat && c.id !== item.id).slice(0, 6);
+        relatedWrap.innerHTML = `<h2 class="font-bold text-base mb-3">Related ${item.cat.replace(' Calculators', '')} Calculators</h2><div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5 text-xs">${related.map(r => `<a href="?calc=${r.id}" onclick="openCalc('${r.id}'); return false;" class="p-2.5 rounded-xl bg-[var(--card-subtle)] border border-[var(--border)] hover:border-[var(--accent)] font-semibold text-[var(--text)] no-underline flex items-center justify-between transition"><span>${r.name}</span><span class="text-[var(--accent)]">→</span></a>`).join('')}</div>`;
+      }
+    }
+
+    function fmtMoney(n) { return '$' + Number(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+
+    function openCalc(id, presetInputs = null) {
+      const item = CATALOG.find(c => c.id === id) || CATALOG[0];
+      activeCalcId = item.id;
+      document.getElementById('calc-breadcrumb-cat').textContent = item.cat.replace(' Calculators', '');
+      document.getElementById('calc-breadcrumb-name').textContent = item.name;
+      document.getElementById('calc-title').textContent = item.name;
+      document.getElementById('calc-desc').textContent = item.desc;
+      document.getElementById('calc-schedule-wrap').classList.add('hidden');
+      document.getElementById('calc-seo-block').innerHTML = getSEOContent(item.id);
+      updateCalcSEO(item);
+      document.getElementById('home-view').classList.add('hidden');
+      document.getElementById('calc-view').classList.remove('hidden');
+      renderFavorites();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      renderCalculator(item.id, document.getElementById('calc-body'), presetInputs);
+    }
+
+    function openSeoModal() {
+      const input = document.getElementById('seo-domain-input');
+      if (!input.value) input.value = (window.location.origin && window.location.origin !== 'null') ? window.location.origin : 'https://yourdomain.me';
+      refreshSeoFiles();
+      document.getElementById('seo-modal').classList.remove('hidden');
+    }
+    function closeSeoModal() { document.getElementById('seo-modal').classList.add('hidden'); }
+    function switchSeoTab(tab) {
+      ['sitemap', 'robots', 'check'].forEach(t => {
+        document.getElementById(`seo-panel-${t}`).classList.toggle('hidden', t !== tab);
+        document.getElementById(`seo-tab-${t}`).className = t === tab ? 'px-3 py-1.5 rounded-lg text-xs font-bold bg-[var(--accent)] text-white' : 'px-3 py-1.5 rounded-lg text-xs font-bold text-[var(--text-muted)]';
+      });
+    }
+    function refreshSeoFiles() {
+      const raw = (document.getElementById('seo-domain-input').value || 'https://yourdomain.me').trim().replace(/\/+$/, '');
+      const today = new Date().toISOString().split('T')[0];
+      const urls = [`  <url>\n    <loc>${raw}/</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>`, ...CATALOG.map(c => `  <url>\n    <loc>${raw}/?calc=${c.id}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>`)];
+      document.getElementById('seo-sitemap-out').value = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>`;
+      document.getElementById('seo-robots-out').value = `User-agent: *\nAllow: /\n\nSitemap: ${raw}/sitemap.xml`;
+    }
+    function downloadSeoFile(filename, content, mime) {
+      const blob = new Blob([content], { type: mime + ';charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a'); a.href = url; a.download = filename; a.click(); URL.revokeObjectURL(url);
+      showToast(`${filename} downloaded!`);
+    }
+
+    function applyPresets(presets) {
+      if (!presets) return;
+      Object.entries(presets).forEach(([k, v]) => {
+        const el = document.getElementById(k);
+        if (!el) return;
+        if (el.type === 'checkbox') el.checked = (v === '1'); else el.value = v;
+      });
+    }
+
+    function renderCalculator(id, container, presets = null) {
+      const scheduleWrap = document.getElementById('calc-schedule-wrap');
+      scheduleWrap.classList.add('hidden'); scheduleWrap.innerHTML = '';
+      switch (id) {
+        case 'mortgage':
+          container.innerHTML = `<div class="lg:col-span-6 bento-card space-y-4"><div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm"><label class="font-medium text-[var(--text-muted)]">Home Price ($)<input id="m-price" type="number" min="0" class="cn-input w-full mt-1" value="400000" /></label><label class="font-medium text-[var(--text-muted)]">Down Payment ($)<input id="m-down" type="number" min="0" class="cn-input w-full mt-1" value="80000" /></label><label class="font-medium text-[var(--text-muted)]">Loan Term (years)<input id="m-term" type="number" min="1" max="50" class="cn-input w-full mt-1" value="30" /></label><label class="font-medium text-[var(--text-muted)]">Interest Rate (%) <span class="cn-tip" data-tip="Annual Percentage Rate (APR).">?</span><input id="m-rate" type="number" min="0" step="0.01" class="cn-input w-full mt-1" value="6.5" /></label><label class="font-medium text-[var(--text-muted)]">Property Tax ($/yr)<input id="m-tax" type="number" min="0" class="cn-input w-full mt-1" value="3600" /></label><label class="font-medium text-[var(--text-muted)]">Home Insurance ($/yr)<input id="m-ins" type="number" min="0" class="cn-input w-full mt-1" value="1200" /></label></div><div id="m-err" class="text-xs text-rose-500 font-semibold hidden"></div><div class="flex gap-2 pt-1"><button class="cn-btn-calc" onclick="calcMortgage(true)">Calculate</button><button class="cn-btn-clear" onclick="openCalc('mortgage')">Reset</button></div></div><div class="lg:col-span-6 lg:sticky lg:top-28" id="m-res"></div>`;
+          applyPresets(presets); calcMortgage(false); break;
+        case 'loan': case 'auto-loan': case 'payment': case 'amortization': case 'finance': case 'interest-rate':
+          container.innerHTML = `<div class="lg:col-span-6 bento-card space-y-4"><div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm"><label class="font-medium text-[var(--text-muted)] sm:col-span-2">Loan Amount ($)<input id="l-amt" type="number" min="0" class="cn-input w-full mt-1" value="25000" /></label><label class="font-medium text-[var(--text-muted)]">Loan Term (years)<input id="l-term" type="number" min="1" max="40" class="cn-input w-full mt-1" value="5" /></label><label class="font-medium text-[var(--text-muted)]">Interest Rate (%)<input id="l-rate" type="number" min="0" step="0.01" class="cn-input w-full mt-1" value="6.0" /></label></div><div class="flex gap-2 pt-1"><button class="cn-btn-calc" onclick="calcLoan(true)">Calculate</button><button class="cn-btn-clear" onclick="openCalc('${id}')">Reset</button></div></div><div class="lg:col-span-6 lg:sticky lg:top-28" id="l-res"></div>`;
+          applyPresets(presets); calcLoan(false); break;
+        case 'compound-interest': case 'interest': case 'investment': case 'retirement': case 'inflation':
+          container.innerHTML = `<div class="lg:col-span-6 bento-card space-y-4"><div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm"><label class="font-medium text-[var(--text-muted)]">Initial Principal ($)<input id="ci-p" type="number" min="0" class="cn-input w-full mt-1" value="10000" /></label><label class="font-medium text-[var(--text-muted)]">Monthly Contribution ($)<input id="ci-m" type="number" min="0" class="cn-input w-full mt-1" value="200" /></label><label class="font-medium text-[var(--text-muted)]">Annual Rate (%)<input id="ci-r" type="number" min="0" step="0.1" class="cn-input w-full mt-1" value="7" /></label><label class="font-medium text-[var(--text-muted)]">Years to Grow<input id="ci-t" type="number" min="1" max="60" class="cn-input w-full mt-1" value="10" /></label><label class="font-medium text-[var(--text-muted)] sm:col-span-2">Compound Frequency<select id="ci-n" class="cn-input w-full mt-1"><option value="12">Monthly (12/yr)</option><option value="4">Quarterly (4/yr)</option><option value="1">Annually (1/yr)</option><option value="365">Daily (365/yr)</option></select></label></div><div class="flex gap-2 pt-1"><button class="cn-btn-calc" onclick="calcCompound(true)">Calculate</button><button class="cn-btn-clear" onclick="openCalc('${id}')">Reset</button></div></div><div class="lg:col-span-6 lg:sticky lg:top-28" id="ci-res"></div>`;
+          applyPresets(presets); calcCompound(false); break;
+        case 'income-tax': case 'salary': case 'sales-tax':
+          container.innerHTML = `<div class="lg:col-span-6 bento-card space-y-4"><div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm"><label class="font-medium text-[var(--text-muted)]">Amount ($)<input id="tx-amt" type="number" min="0" class="cn-input w-full mt-1" value="60000" /></label><label class="font-medium text-[var(--text-muted)]">Tax Rate (%)<input id="tx-rate" type="number" min="0" max="100" step="0.1" class="cn-input w-full mt-1" value="${id === 'sales-tax' ? 8 : 20}" /></label></div><button class="cn-btn-calc" onclick="calcTax('${id}', true)">Calculate</button></div><div class="lg:col-span-6 lg:sticky lg:top-28" id="tx-res"></div>`;
+          applyPresets(presets); calcTax(id, false); break;
+        case 'bmi':
+          currentUnitMode = 'metric';
+          container.innerHTML = `<div class="lg:col-span-6 bento-card space-y-4"><div class="inline-flex p-1 rounded-xl bg-[var(--card-subtle)] border border-[var(--border)]"><button type="button" id="u-metric" onclick="switchHealthUnit('metric', calcBMI)" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-[var(--accent)] text-white">Metric (kg, cm)</button><button type="button" id="u-imperial" onclick="switchHealthUnit('imperial', calcBMI)" class="px-3 py-1.5 rounded-lg text-xs font-bold text-[var(--text-muted)]">Imperial (lbs, ft/in)</button></div><div id="h-metric" class="grid grid-cols-2 gap-3 text-sm"><label class="font-medium text-[var(--text-muted)]">Height (cm)<input id="h-cm" type="number" class="cn-input w-full mt-1" value="175" /></label><label class="font-medium text-[var(--text-muted)]">Weight (kg)<input id="h-kg" type="number" class="cn-input w-full mt-1" value="70" /></label></div><div id="h-imperial" class="hidden grid grid-cols-3 gap-3 text-sm"><label class="font-medium text-[var(--text-muted)]">Height (ft)<input id="h-ft" type="number" class="cn-input w-full mt-1" value="5" /></label><label class="font-medium text-[var(--text-muted)]">Height (in)<input id="h-in" type="number" class="cn-input w-full mt-1" value="9" /></label><label class="font-medium text-[var(--text-muted)]">Weight (lbs)<input id="h-lbs" type="number" class="cn-input w-full mt-1" value="154" /></label></div><button class="cn-btn-calc" onclick="calcBMI(true)">Calculate</button></div><div class="lg:col-span-6 lg:sticky lg:top-28" id="h-res"></div>`;
+          applyPresets(presets); calcBMI(false); break;
+        case 'calorie': case 'bmr': case 'ideal-weight': case 'body-fat':
+          currentUnitMode = 'metric';
+          container.innerHTML = `<div class="lg:col-span-6 bento-card space-y-4"><div class="inline-flex p-1 rounded-xl bg-[var(--card-subtle)] border border-[var(--border)]"><button type="button" id="u-metric" onclick="switchHealthUnit('metric', calcHealth)" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-[var(--accent)] text-white">Metric (kg, cm)</button><button type="button" id="u-imperial" onclick="switchHealthUnit('imperial', calcHealth)" class="px-3 py-1.5 rounded-lg text-xs font-bold text-[var(--text-muted)]">Imperial (lbs, ft/in)</button></div><div class="grid grid-cols-2 gap-3 text-sm"><label class="font-medium text-[var(--text-muted)]">Age<input id="h-age" type="number" class="cn-input w-full mt-1" value="25" /></label><label class="font-medium text-[var(--text-muted)]">Gender<select id="h-sex" class="cn-input w-full mt-1"><option value="m">Male</option><option value="f">Female</option></select></label></div><div id="h-metric" class="grid grid-cols-2 gap-3 text-sm"><label class="font-medium text-[var(--text-muted)]">Height (cm)<input id="h-cm" type="number" class="cn-input w-full mt-1" value="175" /></label><label class="font-medium text-[var(--text-muted)]">Weight (kg)<input id="h-kg" type="number" class="cn-input w-full mt-1" value="70" /></label></div><div id="h-imperial" class="hidden grid grid-cols-3 gap-3 text-sm"><label class="font-medium text-[var(--text-muted)]">Height (ft)<input id="h-ft" type="number" class="cn-input w-full mt-1" value="5" /></label><label class="font-medium text-[var(--text-muted)]">Height (in)<input id="h-in" type="number" class="cn-input w-full mt-1" value="9" /></label><label class="font-medium text-[var(--text-muted)]">Weight (lbs)<input id="h-lbs" type="number" class="cn-input w-full mt-1" value="154" /></label></div>${id==='body-fat'?`<div class="grid grid-cols-2 gap-3 text-sm"><label class="font-medium text-[var(--text-muted)]">Neck (cm)<input id="bf-neck" type="number" class="cn-input w-full mt-1" value="38" /></label><label class="font-medium text-[var(--text-muted)]">Waist (cm)<input id="bf-waist" type="number" class="cn-input w-full mt-1" value="85" /></label></div>`:`<div class="text-sm"><label class="font-medium text-[var(--text-muted)]">Activity Level<select id="h-act" class="cn-input w-full mt-1"><option value="1.2">Sedentary</option><option value="1.375">Light (1-3 d/wk)</option><option value="1.55" selected>Moderate (3-5 d/wk)</option><option value="1.725">Active (6-7 d/wk)</option><option value="1.9">Very Active</option></select></label></div>`}<button class="cn-btn-calc" onclick="calcHealth(true)">Calculate</button></div><div class="lg:col-span-6 lg:sticky lg:top-28" id="h-res"></div>`;
+          applyPresets(presets); calcHealth(false); break;
+        case 'pace':
+          container.innerHTML = `<div class="lg:col-span-6 bento-card space-y-4 text-sm"><div class="grid grid-cols-2 gap-3"><label class="font-medium text-[var(--text-muted)]">Distance (km)<input id="p-dist" type="number" step="0.1" class="cn-input w-full mt-1" value="5" /></label><label class="font-medium text-[var(--text-muted)]">Time (min)<input id="p-min" type="number" step="0.1" class="cn-input w-full mt-1" value="25" /></label></div><button class="cn-btn-calc" onclick="calcPace(true)">Calculate</button></div><div class="lg:col-span-6" id="p-res"></div>`;
+          applyPresets(presets); calcPace(false); break;
+        case 'pregnancy': case 'pregnancy-conception': case 'due-date':
+          container.innerHTML = `<div class="lg:col-span-6 bento-card space-y-4 text-sm"><label class="font-medium text-[var(--text-muted)] block">Last Period Date<input id="preg-lmp" type="date" class="cn-input w-full mt-1" value="2026-06-01" /></label><button class="cn-btn-calc" onclick="calcPregnancy(true)">Calculate</button></div><div class="lg:col-span-6" id="preg-res"></div>`;
+          applyPresets(presets); calcPregnancy(false); break;
+        case 'percentage':
+          container.innerHTML = `<div class="lg:col-span-12 space-y-3 text-sm"><div class="bento-card flex flex-wrap items-center gap-2">What is <input id="pct-a" type="number" class="cn-input w-20" value="15" /> % of <input id="pct-b" type="number" class="cn-input w-24" value="200" /> ? <button class="cn-btn-calc ml-2" onclick="calcPct1()">Calc</button><strong id="pct-r1" class="ml-2 text-emerald-600 dark:text-emerald-400 tabular-nums text-base"></strong></div><div class="bento-card flex flex-wrap items-center gap-2"><input id="pct-c" type="number" class="cn-input w-20" value="25" /> is what % of <input id="pct-d" type="number" class="cn-input w-24" value="100" /> ? <button class="cn-btn-calc ml-2" onclick="calcPct2()">Calc</button><strong id="pct-r2" class="ml-2 text-emerald-600 dark:text-emerald-400 tabular-nums text-base"></strong></div><div class="bento-card flex flex-wrap items-center gap-2">% change from <input id="pct-e" type="number" class="cn-input w-20" value="100" /> to <input id="pct-f" type="number" class="cn-input w-24" value="125" /> ? <button class="cn-btn-calc ml-2" onclick="calcPct3()">Calc</button><strong id="pct-r3" class="ml-2 text-emerald-600 dark:text-emerald-400 tabular-nums text-base"></strong></div></div>`;
+          applyPresets(presets); calcPct1(); calcPct2(); calcPct3(); break;
+        case 'fraction':
+          container.innerHTML = `<div class="lg:col-span-6 bento-card flex items-center gap-3 text-sm"><div class="flex flex-col gap-1"><input id="f-n1" type="number" class="cn-input w-16 text-center" value="1" /><hr class="border-[var(--border-strong)]" /><input id="f-d1" type="number" class="cn-input w-16 text-center" value="2" /></div><select id="f-op" class="cn-input font-bold"><option value="+">+</option><option value="-">−</option><option value="*">×</option><option value="/">÷</option></select><div class="flex flex-col gap-1"><input id="f-n2" type="number" class="cn-input w-16 text-center" value="3" /><hr class="border-[var(--border-strong)]" /><input id="f-d2" type="number" class="cn-input w-16 text-center" value="4" /></div><button class="cn-btn-calc ml-2" onclick="calcFraction()">Calc</button></div><div class="lg:col-span-6" id="f-res"></div>`;
+          applyPresets(presets); calcFraction(); break;
+        case 'random':
+          container.innerHTML = `<div class="lg:col-span-6 bento-card space-y-4 text-sm"><div class="grid grid-cols-2 gap-3"><label class="font-medium text-[var(--text-muted)]">Min<input id="rn-min" type="number" class="cn-input w-full mt-1" value="1" /></label><label class="font-medium text-[var(--text-muted)]">Max<input id="rn-max" type="number" class="cn-input w-full mt-1" value="100" /></label></div><button class="cn-btn-calc" onclick="calcRandom()">Generate</button></div><div class="lg:col-span-6" id="rn-res"></div>`;
+          applyPresets(presets); calcRandom(); break;
+        case 'triangle':
+          container.innerHTML = `<div class="lg:col-span-6 bento-card space-y-4 text-sm"><div class="grid grid-cols-3 gap-3"><label class="font-medium text-[var(--text-muted)]">Side a<input id="tr-a" type="number" class="cn-input w-full mt-1" value="3" /></label><label class="font-medium text-[var(--text-muted)]">Side b<input id="tr-b" type="number" class="cn-input w-full mt-1" value="4" /></label><label class="font-medium text-[var(--text-muted)]">Side c<input id="tr-c" type="number" class="cn-input w-full mt-1" value="5" /></label></div><button class="cn-btn-calc" onclick="calcTriangle()">Calculate</button></div><div class="lg:col-span-6" id="tr-res"></div>`;
+          applyPresets(presets); calcTriangle(); break;
+        case 'std-dev':
+          container.innerHTML = `<div class="lg:col-span-6 bento-card space-y-4 text-sm"><label class="font-medium text-[var(--text-muted)] block">Numbers (comma separated)<textarea id="sd-in" rows="3" class="cn-input w-full mt-1">10, 12, 23, 23, 16, 23, 21, 16</textarea></label><button class="cn-btn-calc" onclick="calcStdDev()">Calculate</button></div><div class="lg:col-span-6" id="sd-res"></div>`;
+          applyPresets(presets); calcStdDev(); break;
+        case 'age':
+          container.innerHTML = `<div class="lg:col-span-6 bento-card space-y-4 text-sm"><div class="grid grid-cols-2 gap-3"><label class="font-medium text-[var(--text-muted)]">Date of Birth<input id="age-dob" type="date" class="cn-input w-full mt-1" value="2000-01-01" /></label><label class="font-medium text-[var(--text-muted)]">As of Date<input id="age-ref" type="date" class="cn-input w-full mt-1" value="${new Date().toISOString().split('T')[0]}" /></label></div><button class="cn-btn-calc" onclick="calcAge(true)">Calculate</button></div><div class="lg:col-span-6" id="age-res"></div>`;
+          applyPresets(presets); calcAge(false); break;
+        case 'date':
+          container.innerHTML = `<div class="lg:col-span-6 bento-card space-y-4 text-sm"><div class="grid grid-cols-2 gap-3"><label class="font-medium text-[var(--text-muted)]">Start Date<input id="dt-1" type="date" class="cn-input w-full mt-1" value="2026-01-01" /></label><label class="font-medium text-[var(--text-muted)]">End Date<input id="dt-2" type="date" class="cn-input w-full mt-1" value="${new Date().toISOString().split('T')[0]}" /></label></div><button class="cn-btn-calc" onclick="calcDateDiff()">Calculate</button></div><div class="lg:col-span-6" id="dt-res"></div>`;
+          applyPresets(presets); calcDateDiff(); break;
+        case 'time': case 'hours':
+          container.innerHTML = `<div class="lg:col-span-6 bento-card space-y-4 text-sm"><div class="grid grid-cols-2 gap-3"><label class="font-medium text-[var(--text-muted)]">Start Time<input id="tm-1" type="time" class="cn-input w-full mt-1" value="09:00" /></label><label class="font-medium text-[var(--text-muted)]">End Time<input id="tm-2" type="time" class="cn-input w-full mt-1" value="17:30" /></label></div><button class="cn-btn-calc" onclick="calcTimeDiff()">Calculate</button></div><div class="lg:col-span-6" id="tm-res"></div>`;
+          applyPresets(presets); calcTimeDiff(); break;
+        case 'gpa': case 'grade':
+          container.innerHTML = `<div class="lg:col-span-6 bento-card space-y-4 text-sm"><div class="space-y-2">${[1,2,3,4].map(i=>`<div class="flex gap-2 items-center"><input class="cn-input flex-1" value="Course ${i}" /><input type="number" class="cn-input w-16 gpa-cr" value="3" /><select class="cn-input gpa-gr"><option value="4">A</option><option value="3.7">A-</option><option value="3.3">B+</option><option value="3">B</option><option value="2">C</option><option value="1">D</option><option value="0">F</option></select></div>`).join('')}</div><button class="cn-btn-calc" onclick="calcGPA()">Calculate GPA</button></div><div class="lg:col-span-6" id="gpa-res"></div>`;
+          calcGPA(); break;
+        case 'concrete':
+          container.innerHTML = `<div class="lg:col-span-6 bento-card space-y-4 text-sm"><div class="grid grid-cols-3 gap-3"><label class="font-medium text-[var(--text-muted)]">Length (ft)<input id="cn-l" type="number" class="cn-input w-full mt-1" value="10" /></label><label class="font-medium text-[var(--text-muted)]">Width (ft)<input id="cn-w" type="number" class="cn-input w-full mt-1" value="10" /></label><label class="font-medium text-[var(--text-muted)]">Depth (in)<input id="cn-d" type="number" class="cn-input w-full mt-1" value="4" /></label></div><button class="cn-btn-calc" onclick="calcConcrete()">Calculate</button></div><div class="lg:col-span-6" id="cn-res"></div>`;
+          applyPresets(presets); calcConcrete(); break;
+        case 'subnet':
+          container.innerHTML = `<div class="lg:col-span-6 bento-card space-y-4 text-sm"><div class="grid grid-cols-2 gap-3"><label class="font-medium text-[var(--text-muted)]">IP Address<input id="sn-ip" type="text" class="cn-input w-full mt-1" value="192.168.1.1" /></label><label class="font-medium text-[var(--text-muted)]">CIDR (/8–/30)<input id="sn-cidr" type="number" min="8" max="30" class="cn-input w-full mt-1" value="24" /></label></div><button class="cn-btn-calc" onclick="calcSubnet()">Calculate</button></div><div class="lg:col-span-6" id="sn-res"></div>`;
+          applyPresets(presets); calcSubnet(); break;
+        case 'password':
+          container.innerHTML = `<div class="lg:col-span-6 bento-card space-y-4 text-sm"><label class="font-medium text-[var(--text-muted)] block">Password Length<input id="pw-len" type="number" min="6" max="64" class="cn-input w-28 mt-1" value="16" /></label><div class="flex flex-wrap gap-4"><label><input id="pw-up" type="checkbox" checked /> Uppercase</label><label><input id="pw-lo" type="checkbox" checked /> Lowercase</label><label><input id="pw-num" type="checkbox" checked /> Numbers</label><label><input id="pw-sym" type="checkbox" checked /> Symbols</label></div><button class="cn-btn-calc" onclick="calcPassword()">Generate Password</button></div><div class="lg:col-span-6" id="pw-res"></div>`;
+          applyPresets(presets); calcPassword(); break;
+        case 'conversion':
+          container.innerHTML = `<div class="lg:col-span-6 bento-card space-y-4 text-sm"><div class="grid grid-cols-2 gap-3"><label class="font-medium text-[var(--text-muted)]">Type<select id="cv-type" class="cn-input w-full mt-1" onchange="updateConvUnits()"><option value="length">Length</option><option value="weight">Weight</option><option value="temp">Temperature</option></select></label><label class="font-medium text-[var(--text-muted)]">Value<input id="cv-val" type="number" class="cn-input w-full mt-1" value="100" oninput="calcConv()" /></label><label class="font-medium text-[var(--text-muted)]">From<select id="cv-from" class="cn-input w-full mt-1" onchange="calcConv()"></select></label><label class="font-medium text-[var(--text-muted)]">To<select id="cv-to" class="cn-input w-full mt-1" onchange="calcConv()"></select></label></div><button class="cn-btn-calc" onclick="calcConv()">Convert</button></div><div class="lg:col-span-6" id="cv-res"></div>`;
+          updateConvUnits(); break;
+      }
+    }
+
+    function switchHealthUnit(target, recalcFn) {
+      if (target === currentUnitMode) return;
+      const cmEl = document.getElementById('h-cm'), kgEl = document.getElementById('h-kg');
+      const ftEl = document.getElementById('h-ft'), inEl = document.getElementById('h-in'), lbsEl = document.getElementById('h-lbs');
+      if (target === 'imperial') {
+        const totalIn = (+cmEl.value || 175) / 2.54;
+        ftEl.value = Math.floor(totalIn / 12); inEl.value = Math.round(totalIn % 12); lbsEl.value = Math.round((+kgEl.value || 70) * 2.20462);
+      } else {
+        const totalIn = (+ftEl.value || 5) * 12 + (+inEl.value || 9);
+        cmEl.value = Math.round(totalIn * 2.54); kgEl.value = Math.round((+lbsEl.value || 154) / 2.20462);
+      }
+      currentUnitMode = target;
+      document.getElementById('h-metric').classList.toggle('hidden', target !== 'metric');
+      document.getElementById('h-imperial').classList.toggle('hidden', target !== 'imperial');
+      document.getElementById('u-metric').className = target === 'metric' ? 'px-3 py-1.5 rounded-lg text-xs font-bold bg-[var(--accent)] text-white' : 'px-3 py-1.5 rounded-lg text-xs font-bold text-[var(--text-muted)]';
+      document.getElementById('u-imperial').className = target === 'imperial' ? 'px-3 py-1.5 rounded-lg text-xs font-bold bg-[var(--accent)] text-white' : 'px-3 py-1.5 rounded-lg text-xs font-bold text-[var(--text-muted)]';
+      recalcFn(false);
+    }
+    function getHealthMetricValues() {
+      if (currentUnitMode === 'metric') return { cm: Math.max(50, +document.getElementById('h-cm').value || 175), kg: Math.max(10, +document.getElementById('h-kg').value || 70) };
+      const totalIn = (+document.getElementById('h-ft').value || 5) * 12 + (+document.getElementById('h-in').value || 9);
+      return { cm: Math.max(50, totalIn * 2.54), kg: Math.max(10, (+document.getElementById('h-lbs').value || 154) / 2.20462) };
+    }
+
+    function renderAmortization(P, rate, n, monthlyPI) {
+      let bal = P, yearly = [], monthly = [], yPrin = 0, yInt = 0;
+      for (let m = 1; m <= n; m++) {
+        const interest = bal * rate, principal = Math.min(bal, monthlyPI - interest);
+        bal = Math.max(0, bal - principal); yPrin += principal; yInt += interest;
+        monthly.push([m, fmtMoney(monthlyPI), fmtMoney(principal), fmtMoney(interest), fmtMoney(bal)]);
+        if (m % 12 === 0 || m === n) { yearly.push([Math.ceil(m / 12), fmtMoney(yPrin), fmtMoney(yInt), fmtMoney(bal)]); yPrin = 0; yInt = 0; }
+      }
+      window._amortData = { yearly, monthly };
+      drawAmortTable(currentScheduleMode);
+    }
+    function drawAmortTable(mode) {
+      currentScheduleMode = mode; const d = window._amortData; if (!d) return;
+      const isYearly = mode === 'yearly';
+      lastScheduleHeaders = isYearly ? ['Year','Principal Paid','Interest Paid','Ending Balance'] : ['Month','Payment','Principal','Interest','Ending Balance'];
+      lastScheduleRows = isYearly ? d.yearly : d.monthly;
+      const wrap = document.getElementById('calc-schedule-wrap'); wrap.classList.remove('hidden');
+      wrap.innerHTML = `<div class="flex flex-wrap items-center justify-between gap-2 mb-3"><h2 class="text-lg font-bold">Amortization Schedule</h2><div class="flex gap-2 no-print"><button type="button" onclick="drawAmortTable('yearly')" class="${isYearly ? 'cn-btn-calc' : 'cn-btn-sec'} text-xs py-1.5 px-3">Yearly</button><button type="button" onclick="drawAmortTable('monthly')" class="${!isYearly ? 'cn-btn-calc' : 'cn-btn-sec'} text-xs py-1.5 px-3">Monthly</button><button type="button" onclick="window.print()" class="cn-btn-sec">Print</button><button type="button" onclick="exportScheduleCSV()" class="cn-btn-sec">Export CSV</button></div></div><div class="overflow-x-auto max-h-96 border border-[var(--border)] rounded-xl"><table class="cn-table"><thead><tr>${lastScheduleHeaders.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${lastScheduleRows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+    }
+
+    function calcMortgage(logHist) {
+      const price = +document.getElementById('m-price').value || 0, down = +document.getElementById('m-down').value || 0;
+      const term = Math.max(1, +document.getElementById('m-term').value || 30), ratePct = Math.max(0, +document.getElementById('m-rate').value || 0);
+      const tax = (+document.getElementById('m-tax').value || 0) / 12, ins = (+document.getElementById('m-ins').value || 0) / 12;
+      const err = document.getElementById('m-err');
+      if (down >= price) { err.textContent = 'Down payment must be less than home price.'; err.classList.remove('hidden'); return; }
+      err.classList.add('hidden');
+      const P = price - down, r = ratePct / 100 / 12, n = term * 12;
+      const pi = r === 0 ? P / n : P * (r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+      const totalMonthly = pi + tax + ins, totalInt = (pi * n) - P;
+      lastResultText = `Monthly Pay: ${fmtMoney(totalMonthly)}`;
+      if (logHist) saveHistory('mortgage', lastResultText, getActiveInputs());
+      const svg = buildDonutSVG([{ label: `Principal (${fmtMoney(P)})`, value: P, color: '#4f46e5' }, { label: `Interest (${fmtMoney(totalInt)})`, value: totalInt, color: '#f43f5e' }, { label: `Taxes & Ins (${fmtMoney((tax+ins)*n)})`, value: (tax+ins)*n, color: '#10b981' }], 'Monthly', fmtMoney(totalMonthly));
+      document.getElementById('m-res').innerHTML = `<div class="cn-result-card"><div class="cn-result-header"><span>Monthly Payment</span><span class="text-2xl">${fmtMoney(totalMonthly)}</span></div><div class="cn-result-body text-sm"><table class="cn-table"><tr><td>Principal &amp; Interest</td><td class="text-right"><strong>${fmtMoney(pi)}</strong></td></tr><tr><td>Property Tax / mo</td><td class="text-right">${fmtMoney(tax)}</td></tr><tr><td>Home Insurance / mo</td><td class="text-right">${fmtMoney(ins)}</td></tr><tr><td>Total Interest (${term} yrs)</td><td class="text-right">${fmtMoney(totalInt)}</td></tr></table>${svg}</div></div>`;
+      renderAmortization(P, r, n, pi);
+    }
+    function calcLoan(logHist) {
+      const P = Math.max(0, +document.getElementById('l-amt').value || 0), term = Math.max(1, +document.getElementById('l-term').value || 5), r = Math.max(0, +document.getElementById('l-rate').value || 0) / 100 / 12, n = term * 12;
+      const pmt = r === 0 ? P / n : P * (r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1), totalPaid = pmt * n, totalInt = totalPaid - P;
+      lastResultText = `Monthly: ${fmtMoney(pmt)} (Int: ${fmtMoney(totalInt)})`;
+      if (logHist) saveHistory(activeCalcId, lastResultText, getActiveInputs());
+      const svg = buildDonutSVG([{ label: `Principal (${fmtMoney(P)})`, value: P, color: '#4f46e5' }, { label: `Total Interest (${fmtMoney(totalInt)})`, value: totalInt, color: '#f43f5e' }], 'Monthly', fmtMoney(pmt));
+      document.getElementById('l-res').innerHTML = `<div class="cn-result-card"><div class="cn-result-header"><span>Monthly Payment</span><span class="text-2xl">${fmtMoney(pmt)}</span></div><div class="cn-result-body text-sm"><table class="cn-table"><tr><td>Total of ${n} Payments</td><td class="text-right"><strong>${fmtMoney(totalPaid)}</strong></td></tr><tr><td>Total Interest</td><td class="text-right">${fmtMoney(totalInt)}</td></tr></table>${svg}</div></div>`;
+      renderAmortization(P, r, n, pmt);
+    }
+    function calcCompound(logHist) {
+      const P = Math.max(0, +document.getElementById('ci-p').value || 0), m = Math.max(0, +document.getElementById('ci-m').value || 0), r = Math.max(0, +document.getElementById('ci-r').value || 0) / 100, t = Math.max(1, +document.getElementById('ci-t').value || 10);
+      let bal = P, rows = [];
+      for (let y = 1; y <= t; y++) { for (let k = 0; k < 12; k++) bal = bal * (1 + r / 12) + m; const contrib = P + m * 12 * y; rows.push([y, fmtMoney(contrib), fmtMoney(bal - contrib), fmtMoney(bal)]); }
+      const contribTotal = P + m * 12 * t, interestTotal = bal - contribTotal;
+      lastResultText = `Balance: ${fmtMoney(bal)}`;
+      if (logHist) saveHistory(activeCalcId, lastResultText, getActiveInputs());
+      const svg = buildDonutSVG([{ label: `Principal (${fmtMoney(P)})`, value: P, color: '#4f46e5' }, { label: `Contributions (${fmtMoney(m*12*t)})`, value: m*12*t, color: '#f59e0b' }, { label: `Interest (${fmtMoney(interestTotal)})`, value: interestTotal, color: '#10b981' }], 'Balance', fmtMoney(bal));
+      document.getElementById('ci-res').innerHTML = `<div class="cn-result-card"><div class="cn-result-header"><span>Ending Balance</span><span class="text-2xl">${fmtMoney(bal)}</span></div><div class="cn-result-body text-sm"><table class="cn-table"><tr><td>Total Contributed</td><td class="text-right">${fmtMoney(contribTotal)}</td></tr><tr><td>Total Interest Earned</td><td class="text-right"><strong>${fmtMoney(interestTotal)}</strong></td></tr></table>${svg}</div></div>`;
+      lastScheduleHeaders = ['Year','Total Contributed','Total Interest','Ending Balance']; lastScheduleRows = rows;
+      const wrap = document.getElementById('calc-schedule-wrap'); wrap.classList.remove('hidden');
+      wrap.innerHTML = `<div class="flex justify-between items-center mb-3"><h2 class="text-lg font-bold">Year-by-Year Growth</h2><div class="flex gap-2 no-print"><button onclick="window.print()" class="cn-btn-sec">Print</button><button onclick="exportScheduleCSV()" class="cn-btn-sec">Export CSV</button></div></div><div class="overflow-x-auto max-h-96 border border-[var(--border)] rounded-xl"><table class="cn-table"><thead><tr>${lastScheduleHeaders.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+    }
+    function calcTax(id, logHist) {
+      const amt = Math.max(0, +document.getElementById('tx-amt').value || 0), rate = Math.max(0, +document.getElementById('tx-rate').value || 0) / 100, tax = amt * rate, isSales = id === 'sales-tax', total = isSales ? amt + tax : amt - tax;
+      lastResultText = isSales ? `Total: ${fmtMoney(total)}` : `Net: ${fmtMoney(total)}`;
+      if (logHist) saveHistory(id, lastResultText, getActiveInputs());
+      document.getElementById('tx-res').innerHTML = `<div class="cn-result-card"><div class="cn-result-header"><span>${isSales ? 'Total with Tax' : 'Net Take-Home'}</span><span>${fmtMoney(total)}</span></div><div class="cn-result-body text-sm"><table class="cn-table"><tr><td>Base</td><td class="text-right">${fmtMoney(amt)}</td></tr><tr><td>Tax (${(rate*100).toFixed(1)}%)</td><td class="text-right">${fmtMoney(tax)}</td></tr>${!isSales?`<tr><td>Monthly Net</td><td class="text-right font-bold">${fmtMoney(total/12)}</td></tr>`:''}</table></div></div>`;
+    }
+    function calcBMI(logHist) {
+      const { cm, kg } = getHealthMetricValues(), bmi = kg / Math.pow(cm / 100, 2);
+      let cat = 'Normal', color = '#10b981'; if (bmi < 18.5) { cat = 'Underweight'; color = '#3b82f6'; } else if (bmi >= 25 && bmi < 30) { cat = 'Overweight'; color = '#f59e0b'; } else if (bmi >= 30) { cat = 'Obese'; color = '#f43f5e'; }
+      lastResultText = `BMI: ${bmi.toFixed(1)} (${cat})`; if (logHist) saveHistory('bmi', lastResultText, getActiveInputs());
+      document.getElementById('h-res').innerHTML = `<div class="cn-result-card"><div class="cn-result-header"><span>Body Mass Index</span><span class="text-2xl">${bmi.toFixed(1)}</span></div><div class="cn-result-body text-sm space-y-2"><div>Category: <span class="px-2.5 py-0.5 rounded-full text-white font-bold text-xs" style="background:${color}">${cat}</span></div><p class="text-xs text-[var(--text-muted)]">Healthy adult BMI range: 18.5 – 24.9 kg/m²</p></div></div>`;
+    }
+    function calcHealth(logHist) {
+      const { cm, kg } = getHealthMetricValues(), age = Math.max(1, +document.getElementById('h-age').value || 25), sex = document.getElementById('h-sex').value;
+      if (activeCalcId === 'body-fat') {
+        const neck = Math.max(10, +document.getElementById('bf-neck').value || 38), waist = Math.max(20, +document.getElementById('bf-waist').value || 85);
+        const bf = Math.max(2, Math.min(60, 495 / (1.0324 - 0.19077 * Math.log10(Math.max(1, waist - neck)) + 0.15456 * Math.log10(cm)) - 450));
+        lastResultText = `Body Fat: ${bf.toFixed(1)}%`; if (logHist) saveHistory('body-fat', lastResultText, getActiveInputs());
+        document.getElementById('h-res').innerHTML = `<div class="cn-result-card"><div class="cn-result-header"><span>Estimated Body Fat</span><span class="text-2xl">${bf.toFixed(1)}%</span></div><div class="cn-result-body text-sm text-[var(--text-muted)]">Calculated using the US Navy circumference method.</div></div>`; return;
+      }
+      const act = +(document.getElementById('h-act')?.value || 1.55), bmr = (10 * kg) + (6.25 * cm) - (5 * age) + (sex === 'm' ? 5 : -161), tdee = bmr * act;
+      lastResultText = `TDEE: ${Math.round(tdee)} kcal/day`; if (logHist) saveHistory(activeCalcId, lastResultText, getActiveInputs());
+      document.getElementById('h-res').innerHTML = `<div class="cn-result-card"><div class="cn-result-header"><span>Daily Calorie Needs</span><span class="text-2xl">${Math.round(tdee)} kcal</span></div><div class="cn-result-body text-sm"><table class="cn-table"><tr><td>BMR (at rest)</td><td class="text-right"><strong>${Math.round(bmr)} kcal/day</strong></td></tr><tr><td>Maintain Weight</td><td class="text-right">${Math.round(tdee)} kcal/day</td></tr><tr><td>Weight Loss (-500)</td><td class="text-right">${Math.round(tdee - 500)} kcal/day</td></tr><tr><td>Weight Gain (+500)</td><td class="text-right">${Math.round(tdee + 500)} kcal/day</td></tr></table></div></div>`;
+    }
+    function calcPace(logHist) {
+      const d = Math.max(0.1, +document.getElementById('p-dist').value || 5), m = Math.max(0.1, +document.getElementById('p-min').value || 25), pace = m / d, mins = Math.floor(pace), secs = Math.round((pace - mins) * 60);
+      lastResultText = `${mins}:${secs.toString().padStart(2,'0')} /km`; if (logHist) saveHistory('pace', lastResultText, getActiveInputs());
+      document.getElementById('p-res').innerHTML = `<div class="cn-result-card"><div class="cn-result-header"><span>Running Pace</span><span class="text-2xl">${lastResultText}</span></div><div class="cn-result-body text-sm">Average Speed: <strong>${(d/(m/60)).toFixed(2)} km/h</strong></div></div>`;
+    }
+    function calcPregnancy(logHist) {
+      const lmp = new Date(document.getElementById('preg-lmp').value); if (isNaN(lmp)) return;
+      const due = new Date(lmp.getTime() + 280 * 86400000); lastResultText = due.toDateString();
+      if (logHist) saveHistory(activeCalcId, lastResultText, getActiveInputs());
+      document.getElementById('preg-res').innerHTML = `<div class="cn-result-card"><div class="cn-result-header"><span>Estimated Due Date</span></div><div class="cn-result-body text-xl font-bold">${lastResultText}</div></div>`;
+    }
+    function calcPct1() { const r = ((+document.getElementById('pct-a').value||0)/100*(+document.getElementById('pct-b').value||0)).toFixed(2); document.getElementById('pct-r1').textContent = `= ${r}`; lastResultText = r; }
+    function calcPct2() { const d = +document.getElementById('pct-d').value||1; document.getElementById('pct-r2').textContent = `= ${(((+document.getElementById('pct-c').value||0)/d)*100).toFixed(2)}%`; }
+    function calcPct3() { const e = +document.getElementById('pct-e').value||1; document.getElementById('pct-r3').textContent = `= ${((((+document.getElementById('pct-f').value||0)-e)/Math.abs(e))*100).toFixed(2)}%`; }
+    function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){[a,b]=[b,a%b];}return a||1;}
+    function calcFraction() {
+      const n1=+document.getElementById('f-n1').value||0, d1=+document.getElementById('f-d1').value||1, n2=+document.getElementById('f-n2').value||0, d2=+document.getElementById('f-d2').value||1, op=document.getElementById('f-op').value;
+      let rn=0, rd=1; if(op==='+'){rn=n1*d2+n2*d1;rd=d1*d2;} if(op==='-'){rn=n1*d2-n2*d1;rd=d1*d2;} if(op==='*'){rn=n1*n2;rd=d1*d2;} if(op==='/'){rn=n1*d2;rd=d1*n2;}
+      const g=gcd(rn,rd); lastResultText = `${rn/g}/${rd/g}`;
+      document.getElementById('f-res').innerHTML = `<div class="cn-result-card"><div class="cn-result-header"><span>Simplified</span><span class="text-2xl">${lastResultText}</span></div><div class="cn-result-body text-sm">Decimal: <strong>${(rn/rd).toFixed(4)}</strong></div></div>`;
+    }
+    function calcRandom() {
+      const min=Math.ceil(+document.getElementById('rn-min').value||0), max=Math.floor(+document.getElementById('rn-max').value||100), r=Math.floor(Math.random()*(max-min+1))+min; lastResultText=String(r);
+      document.getElementById('rn-res').innerHTML = `<div class="cn-result-card"><div class="cn-result-header"><span>Random Integer</span></div><div class="cn-result-body text-4xl font-extrabold tabular-nums text-[var(--accent)]">${r}</div></div>`;
+    }
+    function calcTriangle() {
+      const a=+document.getElementById('tr-a').value||0, b=+document.getElementById('tr-b').value||0, c=+document.getElementById('tr-c').value||0, s=(a+b+c)/2, sq=s*(s-a)*(s-b)*(s-c);
+      document.getElementById('tr-res').innerHTML = sq>0 ? `<div class="cn-result-card"><div class="cn-result-header"><span>Area</span><span class="text-2xl">${Math.sqrt(sq).toFixed(2)}</span></div><div class="cn-result-body text-sm">Perimeter: <strong>${(a+b+c).toFixed(2)}</strong></div></div>` : `<div class="bento-card text-rose-500 font-semibold text-sm">Invalid triangle sides.</div>`;
+    }
+    function calcStdDev() {
+      const nums=document.getElementById('sd-in').value.split(/[\s,]+/).map(Number).filter(n=>!isNaN(n)); if(!nums.length) return;
+      const mean=nums.reduce((a,b)=>a+b,0)/nums.length, v=nums.reduce((a,b)=>a+Math.pow(b-mean,2),0)/nums.length;
+      document.getElementById('sd-res').innerHTML = `<div class="cn-result-card"><div class="cn-result-header"><span>Std Dev (σ)</span><span class="text-2xl">${Math.sqrt(v).toFixed(4)}</span></div><div class="cn-result-body text-sm">Mean: <strong>${mean.toFixed(4)}</strong> • Variance: <strong>${v.toFixed(4)}</strong></div></div>`;
+    }
+    function calcAge(logHist) {
+      const dob=new Date(document.getElementById('age-dob').value), ref=new Date(document.getElementById('age-ref').value);
+      let y=ref.getFullYear()-dob.getFullYear(), m=ref.getMonth()-dob.getMonth(), d=ref.getDate()-dob.getDate();
+      if(d<0){m--;d+=new Date(ref.getFullYear(),ref.getMonth(),0).getDate();} if(m<0){y--;m+=12;}
+      lastResultText = `${y}y ${m}m ${d}d`; if (logHist) saveHistory('age', lastResultText, getActiveInputs());
+      document.getElementById('age-res').innerHTML = `<div class="cn-result-card"><div class="cn-result-header"><span>Exact Age</span><span class="text-xl">${y} yrs ${m} mos ${d} days</span></div><div class="cn-result-body text-sm">Total days lived: <strong>${Math.floor((ref-dob)/86400000).toLocaleString()}</strong></div></div>`;
+    }
+    function calcDateDiff() {
+      const d1=new Date(document.getElementById('dt-1').value), d2=new Date(document.getElementById('dt-2').value), days=Math.abs(Math.round((d2-d1)/86400000)); lastResultText = `${days} days`;
+      document.getElementById('dt-res').innerHTML = `<div class="cn-result-card"><div class="cn-result-header"><span>Date Difference</span><span class="text-2xl">${days.toLocaleString()} days</span></div><div class="cn-result-body text-sm">${(days/7).toFixed(1)} weeks</div></div>`;
+    }
+    function calcTimeDiff() {
+      const [h1,m1]=document.getElementById('tm-1').value.split(':').map(Number), [h2,m2]=document.getElementById('tm-2').value.split(':').map(Number);
+      let diff=(h2*60+m2)-(h1*60+m1); if(diff<0) diff+=1440; lastResultText = `${Math.floor(diff/60)}h ${diff%60}m`;
+      document.getElementById('tm-res').innerHTML = `<div class="cn-result-card"><div class="cn-result-header"><span>Elapsed Time</span><span class="text-2xl">${lastResultText}</span></div><div class="cn-result-body text-sm">Decimal: <strong>${(diff/60).toFixed(2)} hours</strong></div></div>`;
+    }
+    function calcGPA() {
+      const crs=[...document.querySelectorAll('.gpa-cr')].map(el=>+el.value||0), grs=[...document.querySelectorAll('.gpa-gr')].map(el=>+el.value||0);
+      let pts=0, cr=0; crs.forEach((c,i)=>{pts+=c*grs[i];cr+=c;}); lastResultText = `GPA: ${(cr?pts/cr:0).toFixed(2)}`;
+      document.getElementById('gpa-res').innerHTML = `<div class="cn-result-card"><div class="cn-result-header"><span>Semester GPA</span><span class="text-2xl">${(cr?pts/cr:0).toFixed(2)}</span></div><div class="cn-result-body text-sm">Total Credits: <strong>${cr}</strong></div></div>`;
+    }
+    function calcConcrete() {
+      const cuFt=(+document.getElementById('cn-l').value||0)*(+document.getElementById('cn-w').value||0)*((+document.getElementById('cn-d').value||0)/12);
+      document.getElementById('cn-res').innerHTML = `<div class="cn-result-card"><div class="cn-result-header"><span>Volume Needed</span><span class="text-2xl">${(cuFt/27).toFixed(2)} yd³</span></div><div class="cn-result-body text-sm">${cuFt.toFixed(2)} ft³ • ~${Math.ceil(cuFt/0.6)} bags (80lb)</div></div>`;
+    }
+    function calcSubnet() {
+      const cidr=Math.min(30,Math.max(8,+document.getElementById('sn-cidr').value||24));
+      document.getElementById('sn-res').innerHTML = `<div class="cn-result-card"><div class="cn-result-header"><span>CIDR /${cidr}</span><span class="text-xl">${(Math.pow(2,32-cidr)-2).toLocaleString()} hosts</span></div><div class="cn-result-body text-sm text-[var(--text-muted)]">Usable IPv4 host addresses in subnet.</div></div>`;
+    }
+    function calcPassword() {
+      const len=Math.min(64,Math.max(6,+document.getElementById('pw-len').value||16));
+      let chars=''; if(document.getElementById('pw-up').checked) chars+='ABCDEFGHIJKLMNOPQRSTUVWXYZ'; if(document.getElementById('pw-lo').checked) chars+='abcdefghijklmnopqrstuvwxyz'; if(document.getElementById('pw-num').checked) chars+='0123456789'; if(document.getElementById('pw-sym').checked) chars+='!@#$%^&*()-_=+[]{}';
+      if(!chars) chars='abcdefghijklmnopqrstuvwxyz0123456789';
+      let pw=''; for(let i=0;i<len;i++) pw+=chars[Math.floor(Math.random()*chars.length)]; lastResultText=pw;
+      document.getElementById('pw-res').innerHTML = `<div class="cn-result-card"><div class="cn-result-header"><span>Generated Password</span></div><div class="cn-result-body space-y-3"><input readonly class="cn-input w-full font-mono text-sm" value="${pw}" /><button class="cn-btn-calc text-xs" onclick="copyText('${pw}','Password copied!')">Copy Password</button></div></div>`;
+    }
+    const CONV={length:{m:1,km:1000,cm:0.01,mm:0.001,mi:1609.344,ft:0.3048,in:0.0254},weight:{kg:1,g:0.001,lb:0.45359237,oz:0.0283495231},temp:{C:'C',F:'F',K:'K'}};
+    function updateConvUnits(){const t=document.getElementById('cv-type').value,k=Object.keys(CONV[t]);document.getElementById('cv-from').innerHTML=k.map(x=>`<option value="${x}">${x}</option>`).join('');document.getElementById('cv-to').innerHTML=k.map((x,i)=>`<option value="${x}" ${i===1?'selected':''}>${x}</option>`).join('');calcConv();}
+    function calcConv(){const t=document.getElementById('cv-type').value,v=+document.getElementById('cv-val').value||0,f=document.getElementById('cv-from').value,to=document.getElementById('cv-to').value;let r=v;if(t==='temp'){let c=f==='C'?v:(f==='F'?(v-32)*5/9:v-273.15);r=to==='C'?c:(to==='F'?c*9/5+32:c+273.15);}else r=v*CONV[t][f]/CONV[t][to];lastResultText=`${parseFloat(r.toPrecision(8))} ${to}`;document.getElementById('cv-res').innerHTML=`<div class="cn-result-card"><div class="cn-result-header"><span>Converted Value</span><span class="text-2xl">${lastResultText}</span></div><div class="cn-result-body text-sm">${v} ${f} = <strong>${lastResultText}</strong></div></div>`;}
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderFavorites(); renderHistory();
+      const params = new URLSearchParams(window.location.search), calc = params.get('calc');
+      if (calc) { const presets = {}; params.forEach((v, k) => { if (k !== 'calc') presets[k] = v; }); openCalc(calc, presets); }
+    });
+  </script>
+</body>
+</html>
