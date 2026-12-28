@@ -6,13 +6,13 @@
   <title id="page-title">Free Online Calculators — Financial, Math, Health &amp; More</title>
   <meta id="page-desc" name="description" content="Use 40+ free online calculators for finance, mortgage, BMI, calories, math, and more. Instant results, interactive SVG charts, exact formulas &amp; no signup." />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
-  <link rel="canonical" id="canonicalLink" href="https://www.calculator.net/" />
+  <link rel="canonical" id="canonicalLink" href="https://calcuit.me/" />
 
   <!-- Open Graph / Social Meta Tags -->
   <meta property="og:type" content="website" />
   <meta property="og:title" id="ogTitle" content="Free Online Calculators — Financial, Math, Health &amp; More" />
   <meta property="og:description" id="ogDesc" content="Use 40+ free online calculators for finance, mortgage, BMI, calories, math, and more. Instant results, interactive SVG charts, exact formulas &amp; no signup." />
-  <meta property="og:url" id="ogUrl" content="https://www.calculator.net/" />
+  <meta property="og:url" id="ogUrl" content="https://calcuit.me/" />
   <meta property="og:site_name" content="CalcSuite" />
 
   <!-- Twitter Card Meta Tags -->
@@ -35,17 +35,17 @@
       {
         "@type": "WebSite",
         "name": "CalcSuite",
-        "url": "https://www.calculator.net/",
+        "url": "https://calcuit.me/",
         "potentialAction": {
           "@type": "SearchAction",
-          "target": "https://www.calculator.net/?q={search_term_string}",
+          "target": "https://calcuit.me/?q={search_term_string}",
           "query-input": "required name=search_term_string"
         }
       },
       {
         "@type": "Organization",
         "name": "CalcSuite",
-        "url": "https://www.calculator.net/",
+        "url": "https://calcuit.me/",
         "description": "Free, private, offline-capable online calculators for finance, health, math, and science."
       },
       {
@@ -978,7 +978,7 @@
       if (view === 'home') {
         const homeTitle = 'Free Online Calculators — Financial, Math, Health & More';
         const homeDesc = 'Use 40+ free online calculators for finance, mortgage, BMI, calories, math, and more. Instant results, interactive SVG charts, exact formulas & no signup.';
-        const baseOrigin = window.location.origin && window.location.origin !== 'null' ? window.location.origin : 'https://www.calculator.net';
+        const baseOrigin = window.location.origin && window.location.origin !== 'null' ? window.location.origin : 'https://calcuit.me';
         const homeUrl = `${baseOrigin}${window.location.pathname}`;
         document.getElementById('page-title').textContent = homeTitle;
         document.getElementById('page-desc').setAttribute('content', homeDesc);
@@ -994,7 +994,7 @@
     }
 
     function updateCalcSEO(item) {
-      const baseOrigin = window.location.origin && window.location.origin !== 'null' ? window.location.origin : 'https://www.calculator.net';
+      const baseOrigin = window.location.origin && window.location.origin !== 'null' ? window.location.origin : 'https://calcuit.me';
       const calcUrl = `${baseOrigin}${window.location.pathname}?calc=${item.id}`;
       const title = `${item.name} — Free Online Tool & Formula | CalcSuite`;
       const rawDesc = `Free ${item.name}: ${item.desc} Get instant accurate results, exact formulas, worked examples, and zero sign-up.`;
